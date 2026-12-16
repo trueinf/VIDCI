@@ -1,0 +1,1101 @@
+{
+ "asOf": "2026-12-16",
+ "note": "Sample feeds for the prototype, shaped like real exports. Not real data: replace them by importing your own.",
+ "search": [
+  {
+   "query": "margazhi kolam designs",
+   "region": "Tamil Nadu",
+   "points": [
+    {
+     "date": "2026-09-27",
+     "value": 6
+    },
+    {
+     "date": "2026-10-04",
+     "value": 5
+    },
+    {
+     "date": "2026-10-11",
+     "value": 6
+    },
+    {
+     "date": "2026-10-18",
+     "value": 7
+    },
+    {
+     "date": "2026-10-25",
+     "value": 6
+    },
+    {
+     "date": "2026-11-01",
+     "value": 8
+    },
+    {
+     "date": "2026-11-08",
+     "value": 9
+    },
+    {
+     "date": "2026-11-15",
+     "value": 11
+    },
+    {
+     "date": "2026-11-22",
+     "value": 14
+    },
+    {
+     "date": "2026-11-29",
+     "value": 18
+    },
+    {
+     "date": "2026-12-06",
+     "value": 41
+    },
+    {
+     "date": "2026-12-13",
+     "value": 77
+    }
+   ]
+  },
+  {
+   "query": "kutcheri schedule 2026",
+   "region": "Tamil Nadu",
+   "points": [
+    {
+     "date": "2026-09-27",
+     "value": 3
+    },
+    {
+     "date": "2026-10-04",
+     "value": 4
+    },
+    {
+     "date": "2026-10-11",
+     "value": 6
+    },
+    {
+     "date": "2026-10-18",
+     "value": 9
+    },
+    {
+     "date": "2026-10-25",
+     "value": 15
+    },
+    {
+     "date": "2026-11-01",
+     "value": 38
+    },
+    {
+     "date": "2026-11-08",
+     "value": 71
+    },
+    {
+     "date": "2026-11-15",
+     "value": 100
+    },
+    {
+     "date": "2026-11-22",
+     "value": 64
+    },
+    {
+     "date": "2026-11-29",
+     "value": 40
+    },
+    {
+     "date": "2026-12-06",
+     "value": 31
+    },
+    {
+     "date": "2026-12-13",
+     "value": 27
+    }
+   ]
+  },
+  {
+   "query": "chennai rain concert cancelled",
+   "region": "Tamil Nadu",
+   "points": [
+    {
+     "date": "2026-09-27",
+     "value": 1
+    },
+    {
+     "date": "2026-10-04",
+     "value": 1
+    },
+    {
+     "date": "2026-10-11",
+     "value": 2
+    },
+    {
+     "date": "2026-10-18",
+     "value": 1
+    },
+    {
+     "date": "2026-10-25",
+     "value": 2
+    },
+    {
+     "date": "2026-11-01",
+     "value": 3
+    },
+    {
+     "date": "2026-11-08",
+     "value": 2
+    },
+    {
+     "date": "2026-11-15",
+     "value": 4
+    },
+    {
+     "date": "2026-11-22",
+     "value": 3
+    },
+    {
+     "date": "2026-11-29",
+     "value": 5
+    },
+    {
+     "date": "2026-12-06",
+     "value": 29
+    },
+    {
+     "date": "2026-12-13",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "query": "vaikunta ekadasi 2026",
+   "region": "Tamil Nadu",
+   "points": [
+    {
+     "date": "2026-09-27",
+     "value": 2
+    },
+    {
+     "date": "2026-10-04",
+     "value": 2
+    },
+    {
+     "date": "2026-10-11",
+     "value": 3
+    },
+    {
+     "date": "2026-10-18",
+     "value": 2
+    },
+    {
+     "date": "2026-10-25",
+     "value": 3
+    },
+    {
+     "date": "2026-11-01",
+     "value": 3
+    },
+    {
+     "date": "2026-11-08",
+     "value": 4
+    },
+    {
+     "date": "2026-11-15",
+     "value": 5
+    },
+    {
+     "date": "2026-11-22",
+     "value": 6
+    },
+    {
+     "date": "2026-11-29",
+     "value": 9
+    },
+    {
+     "date": "2026-12-06",
+     "value": 22
+    },
+    {
+     "date": "2026-12-13",
+     "value": 48
+    }
+   ]
+  },
+  {
+   "query": "kutcheri saree outfit ideas",
+   "region": "Tamil Nadu",
+   "points": [
+    {
+     "date": "2026-09-27",
+     "value": 4
+    },
+    {
+     "date": "2026-10-04",
+     "value": 4
+    },
+    {
+     "date": "2026-10-11",
+     "value": 5
+    },
+    {
+     "date": "2026-10-18",
+     "value": 4
+    },
+    {
+     "date": "2026-10-25",
+     "value": 5
+    },
+    {
+     "date": "2026-11-01",
+     "value": 6
+    },
+    {
+     "date": "2026-11-08",
+     "value": 7
+    },
+    {
+     "date": "2026-11-15",
+     "value": 8
+    },
+    {
+     "date": "2026-11-22",
+     "value": 10
+    },
+    {
+     "date": "2026-11-29",
+     "value": 13
+    },
+    {
+     "date": "2026-12-06",
+     "value": 27
+    },
+    {
+     "date": "2026-12-13",
+     "value": 46
+    }
+   ]
+  },
+  {
+   "query": "chennai book fair 2027",
+   "region": "Tamil Nadu",
+   "points": [
+    {
+     "date": "2026-09-27",
+     "value": 2
+    },
+    {
+     "date": "2026-10-04",
+     "value": 2
+    },
+    {
+     "date": "2026-10-11",
+     "value": 1
+    },
+    {
+     "date": "2026-10-18",
+     "value": 2
+    },
+    {
+     "date": "2026-10-25",
+     "value": 2
+    },
+    {
+     "date": "2026-11-01",
+     "value": 3
+    },
+    {
+     "date": "2026-11-08",
+     "value": 2
+    },
+    {
+     "date": "2026-11-15",
+     "value": 3
+    },
+    {
+     "date": "2026-11-22",
+     "value": 4
+    },
+    {
+     "date": "2026-11-29",
+     "value": 6
+    },
+    {
+     "date": "2026-12-06",
+     "value": 13
+    },
+    {
+     "date": "2026-12-13",
+     "value": 26
+    }
+   ]
+  },
+  {
+   "query": "jailer 2 bgm",
+   "region": "Tamil Nadu",
+   "points": [
+    {
+     "date": "2026-09-27",
+     "value": 12
+    },
+    {
+     "date": "2026-10-04",
+     "value": 14
+    },
+    {
+     "date": "2026-10-11",
+     "value": 40
+    },
+    {
+     "date": "2026-10-18",
+     "value": 88
+    },
+    {
+     "date": "2026-10-25",
+     "value": 100
+    },
+    {
+     "date": "2026-11-01",
+     "value": 86
+    },
+    {
+     "date": "2026-11-08",
+     "value": 74
+    },
+    {
+     "date": "2026-11-15",
+     "value": 70
+    },
+    {
+     "date": "2026-11-22",
+     "value": 66
+    },
+    {
+     "date": "2026-11-29",
+     "value": 68
+    },
+    {
+     "date": "2026-12-06",
+     "value": 72
+    },
+    {
+     "date": "2026-12-13",
+     "value": 75
+    }
+   ]
+  },
+  {
+   "query": "how to get kutcheri tickets",
+   "region": "Tamil Nadu",
+   "points": [
+    {
+     "date": "2026-09-27",
+     "value": 5
+    },
+    {
+     "date": "2026-10-04",
+     "value": 6
+    },
+    {
+     "date": "2026-10-11",
+     "value": 7
+    },
+    {
+     "date": "2026-10-18",
+     "value": 9
+    },
+    {
+     "date": "2026-10-25",
+     "value": 12
+    },
+    {
+     "date": "2026-11-01",
+     "value": 22
+    },
+    {
+     "date": "2026-11-08",
+     "value": 35
+    },
+    {
+     "date": "2026-11-15",
+     "value": 41
+    },
+    {
+     "date": "2026-11-22",
+     "value": 38
+    },
+    {
+     "date": "2026-11-29",
+     "value": 44
+    },
+    {
+     "date": "2026-12-06",
+     "value": 52
+    },
+    {
+     "date": "2026-12-13",
+     "value": 58
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "ev-rain",
+   "title": "Heavy rain advisory for Chennai (sample)",
+   "start": "2026-12-17",
+   "end": "2026-12-19",
+   "place": "Chennai",
+   "category": "Weather"
+  },
+  {
+   "id": "ev-ekadasi",
+   "title": "Vaikunta Ekadasi (sample date)",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "place": "Parthasarathy temple, Triplicane",
+   "category": "Festival"
+  },
+  {
+   "id": "ev-bookfair",
+   "title": "Chennai Book Fair (sample dates)",
+   "start": "2027-01-08",
+   "end": "2027-01-21",
+   "place": "YMCA grounds, Nandanam",
+   "category": "Fair"
+  },
+  {
+   "id": "ev-xmas",
+   "title": "Christmas",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "place": "Chennai",
+   "category": "Holiday"
+  },
+  {
+   "id": "ev-nye",
+   "title": "New Year's Eve",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "place": "Chennai",
+   "category": "Holiday"
+  },
+  {
+   "id": "ev-pongal",
+   "title": "Pongal",
+   "start": "2027-01-14",
+   "end": "2027-01-17",
+   "place": "Tamil Nadu",
+   "category": "Festival"
+  },
+  {
+   "id": "ev-aradhana",
+   "title": "Thyagaraja Aradhana (sample dates)",
+   "start": "2027-01-02",
+   "end": "2027-01-06",
+   "place": "Thiruvaiyaru",
+   "category": "Music festival"
+  },
+  {
+   "id": "ev-old",
+   "title": "Season schedules released",
+   "start": "2026-11-15",
+   "end": "2026-11-15",
+   "place": "Chennai",
+   "category": "Music season"
+  }
+ ],
+ "social": [
+  {
+   "tag": "#KutcheriOOTD",
+   "platform": "Instagram",
+   "points": [
+    {
+     "date": "2026-11-18",
+     "posts": 24
+    },
+    {
+     "date": "2026-11-19",
+     "posts": 25
+    },
+    {
+     "date": "2026-11-20",
+     "posts": 26
+    },
+    {
+     "date": "2026-11-21",
+     "posts": 24
+    },
+    {
+     "date": "2026-11-22",
+     "posts": 25
+    },
+    {
+     "date": "2026-11-23",
+     "posts": 26
+    },
+    {
+     "date": "2026-11-24",
+     "posts": 24
+    },
+    {
+     "date": "2026-11-25",
+     "posts": 25
+    },
+    {
+     "date": "2026-11-26",
+     "posts": 26
+    },
+    {
+     "date": "2026-11-27",
+     "posts": 24
+    },
+    {
+     "date": "2026-11-28",
+     "posts": 25
+    },
+    {
+     "date": "2026-11-29",
+     "posts": 26
+    },
+    {
+     "date": "2026-11-30",
+     "posts": 24
+    },
+    {
+     "date": "2026-12-01",
+     "posts": 25
+    },
+    {
+     "date": "2026-12-02",
+     "posts": 26
+    },
+    {
+     "date": "2026-12-03",
+     "posts": 24
+    },
+    {
+     "date": "2026-12-04",
+     "posts": 25
+    },
+    {
+     "date": "2026-12-05",
+     "posts": 26
+    },
+    {
+     "date": "2026-12-06",
+     "posts": 24
+    },
+    {
+     "date": "2026-12-07",
+     "posts": 25
+    },
+    {
+     "date": "2026-12-08",
+     "posts": 26
+    },
+    {
+     "date": "2026-12-09",
+     "posts": 46
+    },
+    {
+     "date": "2026-12-10",
+     "posts": 69
+    },
+    {
+     "date": "2026-12-11",
+     "posts": 91
+    },
+    {
+     "date": "2026-12-12",
+     "posts": 113
+    },
+    {
+     "date": "2026-12-13",
+     "posts": 135
+    },
+    {
+     "date": "2026-12-14",
+     "posts": 158
+    },
+    {
+     "date": "2026-12-15",
+     "posts": 180
+    }
+   ]
+  },
+  {
+   "tag": "#MargazhiKolam",
+   "platform": "Instagram",
+   "points": [
+    {
+     "date": "2026-11-18",
+     "posts": 60
+    },
+    {
+     "date": "2026-11-19",
+     "posts": 61
+    },
+    {
+     "date": "2026-11-20",
+     "posts": 62
+    },
+    {
+     "date": "2026-11-21",
+     "posts": 60
+    },
+    {
+     "date": "2026-11-22",
+     "posts": 61
+    },
+    {
+     "date": "2026-11-23",
+     "posts": 62
+    },
+    {
+     "date": "2026-11-24",
+     "posts": 60
+    },
+    {
+     "date": "2026-11-25",
+     "posts": 61
+    },
+    {
+     "date": "2026-11-26",
+     "posts": 62
+    },
+    {
+     "date": "2026-11-27",
+     "posts": 60
+    },
+    {
+     "date": "2026-11-28",
+     "posts": 61
+    },
+    {
+     "date": "2026-11-29",
+     "posts": 62
+    },
+    {
+     "date": "2026-11-30",
+     "posts": 60
+    },
+    {
+     "date": "2026-12-01",
+     "posts": 61
+    },
+    {
+     "date": "2026-12-02",
+     "posts": 62
+    },
+    {
+     "date": "2026-12-03",
+     "posts": 60
+    },
+    {
+     "date": "2026-12-04",
+     "posts": 61
+    },
+    {
+     "date": "2026-12-05",
+     "posts": 62
+    },
+    {
+     "date": "2026-12-06",
+     "posts": 60
+    },
+    {
+     "date": "2026-12-07",
+     "posts": 61
+    },
+    {
+     "date": "2026-12-08",
+     "posts": 62
+    },
+    {
+     "date": "2026-12-09",
+     "posts": 111
+    },
+    {
+     "date": "2026-12-10",
+     "posts": 163
+    },
+    {
+     "date": "2026-12-11",
+     "posts": 214
+    },
+    {
+     "date": "2026-12-12",
+     "posts": 266
+    },
+    {
+     "date": "2026-12-13",
+     "posts": 317
+    },
+    {
+     "date": "2026-12-14",
+     "posts": 369
+    },
+    {
+     "date": "2026-12-15",
+     "posts": 420
+    }
+   ]
+  },
+  {
+   "tag": "#ChennaiRains",
+   "platform": "X",
+   "points": [
+    {
+     "date": "2026-11-18",
+     "posts": 40
+    },
+    {
+     "date": "2026-11-19",
+     "posts": 41
+    },
+    {
+     "date": "2026-11-20",
+     "posts": 42
+    },
+    {
+     "date": "2026-11-21",
+     "posts": 40
+    },
+    {
+     "date": "2026-11-22",
+     "posts": 41
+    },
+    {
+     "date": "2026-11-23",
+     "posts": 42
+    },
+    {
+     "date": "2026-11-24",
+     "posts": 40
+    },
+    {
+     "date": "2026-11-25",
+     "posts": 41
+    },
+    {
+     "date": "2026-11-26",
+     "posts": 42
+    },
+    {
+     "date": "2026-11-27",
+     "posts": 40
+    },
+    {
+     "date": "2026-11-28",
+     "posts": 41
+    },
+    {
+     "date": "2026-11-29",
+     "posts": 42
+    },
+    {
+     "date": "2026-11-30",
+     "posts": 40
+    },
+    {
+     "date": "2026-12-01",
+     "posts": 41
+    },
+    {
+     "date": "2026-12-02",
+     "posts": 42
+    },
+    {
+     "date": "2026-12-03",
+     "posts": 40
+    },
+    {
+     "date": "2026-12-04",
+     "posts": 41
+    },
+    {
+     "date": "2026-12-05",
+     "posts": 42
+    },
+    {
+     "date": "2026-12-06",
+     "posts": 40
+    },
+    {
+     "date": "2026-12-07",
+     "posts": 41
+    },
+    {
+     "date": "2026-12-08",
+     "posts": 42
+    },
+    {
+     "date": "2026-12-09",
+     "posts": 121
+    },
+    {
+     "date": "2026-12-10",
+     "posts": 203
+    },
+    {
+     "date": "2026-12-11",
+     "posts": 284
+    },
+    {
+     "date": "2026-12-12",
+     "posts": 366
+    },
+    {
+     "date": "2026-12-13",
+     "posts": 447
+    },
+    {
+     "date": "2026-12-14",
+     "posts": 529
+    },
+    {
+     "date": "2026-12-15",
+     "posts": 610
+    }
+   ]
+  },
+  {
+   "tag": "#Jailer2",
+   "platform": "Instagram",
+   "points": [
+    {
+     "date": "2026-11-18",
+     "posts": 900
+    },
+    {
+     "date": "2026-11-19",
+     "posts": 901
+    },
+    {
+     "date": "2026-11-20",
+     "posts": 902
+    },
+    {
+     "date": "2026-11-21",
+     "posts": 900
+    },
+    {
+     "date": "2026-11-22",
+     "posts": 901
+    },
+    {
+     "date": "2026-11-23",
+     "posts": 902
+    },
+    {
+     "date": "2026-11-24",
+     "posts": 900
+    },
+    {
+     "date": "2026-11-25",
+     "posts": 901
+    },
+    {
+     "date": "2026-11-26",
+     "posts": 902
+    },
+    {
+     "date": "2026-11-27",
+     "posts": 900
+    },
+    {
+     "date": "2026-11-28",
+     "posts": 901
+    },
+    {
+     "date": "2026-11-29",
+     "posts": 902
+    },
+    {
+     "date": "2026-11-30",
+     "posts": 900
+    },
+    {
+     "date": "2026-12-01",
+     "posts": 901
+    },
+    {
+     "date": "2026-12-02",
+     "posts": 902
+    },
+    {
+     "date": "2026-12-03",
+     "posts": 900
+    },
+    {
+     "date": "2026-12-04",
+     "posts": 901
+    },
+    {
+     "date": "2026-12-05",
+     "posts": 902
+    },
+    {
+     "date": "2026-12-06",
+     "posts": 900
+    },
+    {
+     "date": "2026-12-07",
+     "posts": 901
+    },
+    {
+     "date": "2026-12-08",
+     "posts": 902
+    },
+    {
+     "date": "2026-12-09",
+     "posts": 906
+    },
+    {
+     "date": "2026-12-10",
+     "posts": 911
+    },
+    {
+     "date": "2026-12-11",
+     "posts": 917
+    },
+    {
+     "date": "2026-12-12",
+     "posts": 923
+    },
+    {
+     "date": "2026-12-13",
+     "posts": 929
+    },
+    {
+     "date": "2026-12-14",
+     "posts": 934
+    },
+    {
+     "date": "2026-12-15",
+     "posts": 940
+    }
+   ]
+  },
+  {
+   "tag": "#BookFairChennai",
+   "platform": "Instagram",
+   "points": [
+    {
+     "date": "2026-11-18",
+     "posts": 5
+    },
+    {
+     "date": "2026-11-19",
+     "posts": 6
+    },
+    {
+     "date": "2026-11-20",
+     "posts": 7
+    },
+    {
+     "date": "2026-11-21",
+     "posts": 5
+    },
+    {
+     "date": "2026-11-22",
+     "posts": 6
+    },
+    {
+     "date": "2026-11-23",
+     "posts": 7
+    },
+    {
+     "date": "2026-11-24",
+     "posts": 5
+    },
+    {
+     "date": "2026-11-25",
+     "posts": 6
+    },
+    {
+     "date": "2026-11-26",
+     "posts": 7
+    },
+    {
+     "date": "2026-11-27",
+     "posts": 5
+    },
+    {
+     "date": "2026-11-28",
+     "posts": 6
+    },
+    {
+     "date": "2026-11-29",
+     "posts": 7
+    },
+    {
+     "date": "2026-11-30",
+     "posts": 5
+    },
+    {
+     "date": "2026-12-01",
+     "posts": 6
+    },
+    {
+     "date": "2026-12-02",
+     "posts": 7
+    },
+    {
+     "date": "2026-12-03",
+     "posts": 5
+    },
+    {
+     "date": "2026-12-04",
+     "posts": 6
+    },
+    {
+     "date": "2026-12-05",
+     "posts": 7
+    },
+    {
+     "date": "2026-12-06",
+     "posts": 5
+    },
+    {
+     "date": "2026-12-07",
+     "posts": 6
+    },
+    {
+     "date": "2026-12-08",
+     "posts": 7
+    },
+    {
+     "date": "2026-12-09",
+     "posts": 7
+    },
+    {
+     "date": "2026-12-10",
+     "posts": 10
+    },
+    {
+     "date": "2026-12-11",
+     "posts": 12
+    },
+    {
+     "date": "2026-12-12",
+     "posts": 15
+    },
+    {
+     "date": "2026-12-13",
+     "posts": 17
+    },
+    {
+     "date": "2026-12-14",
+     "posts": 20
+    },
+    {
+     "date": "2026-12-15",
+     "posts": 22
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "search": "Sample data (Google Trends shape)",
+  "calendar": "Sample data",
+  "social": "Sample data"
+ }
+}

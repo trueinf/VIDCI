@@ -1,0 +1,2403 @@
+{
+ "today": "2026-12-01",
+ "creators": [
+  {
+   "id": "CR-01",
+   "name": "Meera",
+   "handle": "@meera.sings.slow",
+   "tier": "New creator",
+   "followers": "Not yet posting",
+   "goal": "Growth",
+   "lang": "English with Tamil music terms",
+   "src": "Declared · low confidence",
+   "thesis": "Earnest vocal student sharing the real practice life behind the season.",
+   "core": [
+    "Voice-first, face optional",
+    "Learner's honesty",
+    "Respect for teacher"
+   ],
+   "never": [
+    "Criticising other artists",
+    "Mocking traditions"
+   ],
+   "off": [
+    "Talking-head opinion",
+    "Comedy skits"
+   ],
+   "skills": [
+    "singing",
+    "explaining"
+   ],
+   "effort": 1,
+   "boundary": [
+    "skit",
+    "comedy",
+    "talking head opinion",
+    "criticis",
+    "roast"
+   ],
+   "sig": [
+    "SIG-01",
+    "SIG-02",
+    "SIG-03",
+    "SIG-07",
+    "SIG-10",
+    "SIG-12",
+    "SIG-19",
+    "SIG-20"
+   ],
+   "perf": "Not yet posting",
+   "insider": "Insider"
+  },
+  {
+   "id": "CR-02",
+   "name": "Arjun",
+   "handle": "@arjun.in.row.f",
+   "tier": "New creator",
+   "followers": "Not yet posting",
+   "goal": "Community",
+   "lang": "English, Tanglish asides",
+   "src": "Declared · low confidence",
+   "thesis": "Analytical rasika with dry humour who makes the season make sense for newcomers.",
+   "core": [
+    "Dry humour",
+    "Data and notebooks",
+    "Bringing newcomers in"
+   ],
+   "never": [
+    "Ranking named artists",
+    "Community or caste debates"
+   ],
+   "off": [
+    "High-energy skits",
+    "Trending-audio montages"
+   ],
+   "skills": [
+    "explaining",
+    "acting"
+   ],
+   "effort": 2,
+   "boundary": [
+    "dance",
+    "food tasting"
+   ],
+   "sig": [
+    "SIG-01",
+    "SIG-04",
+    "SIG-12",
+    "SIG-15",
+    "SIG-19",
+    "SIG-20"
+   ],
+   "perf": "Not yet posting",
+   "insider": "Insider"
+  },
+  {
+   "id": "CR-03",
+   "name": "Kavya",
+   "handle": "@kavya.frames",
+   "tier": "New creator",
+   "followers": "Not yet posting",
+   "goal": "Reach",
+   "lang": "English, occasional Telugu",
+   "src": "Declared · low confidence",
+   "thesis": "Curious first-season visitor with a designer's eye for detail and colour.",
+   "core": [
+    "Designer's eye",
+    "Faceless voiceover",
+    "Respectful outsider"
+   ],
+   "never": [
+    "Exoticising locals",
+    "Mocking customs"
+   ],
+   "off": [
+    "Talking-head opinions",
+    "Food-tasting reels"
+   ],
+   "skills": [
+    "editing",
+    "voiceover"
+   ],
+   "effort": 2,
+   "boundary": [
+    "talking head",
+    "skit",
+    "food tasting",
+    "exotic"
+   ],
+   "sig": [
+    "SIG-01",
+    "SIG-02",
+    "SIG-12",
+    "SIG-14",
+    "SIG-19",
+    "SIG-20"
+   ],
+   "perf": "Not yet posting",
+   "insider": "Outsider"
+  },
+  {
+   "id": "CR-04",
+   "name": "Varadhan",
+   "handle": "@varadhan.from.hr",
+   "tier": "Mid-tier",
+   "followers": "18K",
+   "goal": "Relatability",
+   "lang": "Tanglish (60% Tamil)",
+   "src": "Observed · 60 reels · medium",
+   "thesis": "Deadpan comic turning office life into 3-character skits, about 25 seconds.",
+   "core": [
+    "Deadpan delivery",
+    "Three characters, one actor",
+    "Office setting",
+    "Punchline at the very end"
+   ],
+   "never": [
+    "Profanity",
+    "Politics",
+    "Punching down at juniors"
+   ],
+   "off": [
+    "High-energy family skits",
+    "Food tasting"
+   ],
+   "skills": [
+    "acting",
+    "multi_character",
+    "editing"
+   ],
+   "effort": 1,
+   "boundary": [
+    "food tasting",
+    "tasting reel",
+    "dance",
+    "high energy family",
+    "profanity",
+    "politic"
+   ],
+   "sig": [
+    "SIG-01",
+    "SIG-02",
+    "SIG-06",
+    "SIG-12",
+    "SIG-17",
+    "SIG-19"
+   ],
+   "perf": "Median 21K views · share-heavy",
+   "insider": "Outsider"
+  },
+  {
+   "id": "CR-05",
+   "name": "Kalyani",
+   "handle": "@kalyani.and.family",
+   "tier": "Mid-tier",
+   "followers": "25K",
+   "goal": "Relatability",
+   "lang": "Tamil",
+   "src": "Observed · 80 reels · medium",
+   "thesis": "High-energy comic who plays every member of a loud, loving Tamil family.",
+   "core": [
+    "Plays every family member",
+    "High energy",
+    "Affection under the chaos"
+   ],
+   "never": [
+    "Mocking elders cruelly",
+    "Profanity"
+   ],
+   "off": [
+    "Deadpan office humour",
+    "Serious explainers"
+   ],
+   "skills": [
+    "acting",
+    "multi_character",
+    "costume"
+   ],
+   "effort": 2,
+   "boundary": [
+    "deadpan",
+    "explainer",
+    "profanity",
+    "cruel"
+   ],
+   "sig": [
+    "SIG-01",
+    "SIG-02",
+    "SIG-06",
+    "SIG-12",
+    "SIG-17",
+    "SIG-19"
+   ],
+   "perf": "Median 30K views · share and comment heavy",
+   "insider": "Outsider"
+  },
+  {
+   "id": "CR-06",
+   "name": "Ananya",
+   "handle": "@ananya.adavus",
+   "tier": "Mid-tier",
+   "followers": "12K",
+   "goal": "Growth",
+   "lang": "English with Tamil terms",
+   "src": "Observed · 45 reels · medium",
+   "thesis": "Classically trained dancer pairing tradition with modern music and styling.",
+   "core": [
+    "Classical technique",
+    "Modern edit and styling",
+    "Beat-synced"
+   ],
+   "never": [
+    "Disrespecting the form or gurus",
+    "Sexualised framing"
+   ],
+   "off": [
+    "Talking-head explainers",
+    "Comedy skits"
+   ],
+   "skills": [
+    "dance",
+    "editing"
+   ],
+   "effort": 2,
+   "boundary": [
+    "food tasting",
+    "politic",
+    "skit"
+   ],
+   "sig": [
+    "SIG-01",
+    "SIG-02",
+    "SIG-07",
+    "SIG-12",
+    "SIG-16",
+    "SIG-17",
+    "SIG-18"
+   ],
+   "perf": "Median 16K views · save-heavy",
+   "insider": "Insider"
+  },
+  {
+   "id": "CR-07",
+   "name": "Rahul",
+   "handle": "@rahul.money.machi",
+   "tier": "Mid-tier",
+   "followers": "30K",
+   "goal": "Utility",
+   "lang": "Tanglish (50/50)",
+   "src": "Observed · 90 reels · medium",
+   "thesis": "Calm explainer of money for young salaried Chennai professionals.",
+   "core": [
+    "Numbers on screen",
+    "Calm and reassuring",
+    "Everyday money"
+   ],
+   "never": [
+    "Stock tips",
+    "Crypto promotion",
+    "Shaming spending"
+   ],
+   "off": [
+    "Skits",
+    "Performance content"
+   ],
+   "skills": [
+    "explaining",
+    "editing"
+   ],
+   "effort": 1,
+   "boundary": [
+    "dance",
+    "skit",
+    "investment tip",
+    "shame"
+   ],
+   "sig": [
+    "SIG-01",
+    "SIG-02",
+    "SIG-04",
+    "SIG-12",
+    "SIG-15",
+    "SIG-17",
+    "SIG-19"
+   ],
+   "perf": "Median 38K views · save-heavy",
+   "insider": "Outsider"
+  },
+  {
+   "id": "CR-08",
+   "name": "Senthil",
+   "handle": "@senthil.saapadu.stories",
+   "tier": "Near-influencer",
+   "followers": "180K",
+   "goal": "Reach",
+   "lang": "Tamil, light English",
+   "src": "Observed · 150 reels · high",
+   "thesis": "Warm storyteller who links food to the people and history behind it.",
+   "core": [
+    "Story over tasting",
+    "People behind the food",
+    "Warm Tamil narration"
+   ],
+   "never": [
+    "Negative reviews of small businesses",
+    "Ranking eateries"
+   ],
+   "off": [
+    "Plain canteen tasting with a rating",
+    "'Best canteen' rankings"
+   ],
+   "skills": [
+    "cooking",
+    "explaining",
+    "location_shoot"
+   ],
+   "effort": 3,
+   "boundary": [
+    "dance",
+    "prank",
+    "rating",
+    "/10",
+    "best canteen"
+   ],
+   "sig": [
+    "SIG-01",
+    "SIG-02",
+    "SIG-12",
+    "SIG-16",
+    "SIG-17",
+    "SIG-19"
+   ],
+   "perf": "Median 210K views · share and save heavy",
+   "insider": "Adjacent"
+  },
+  {
+   "id": "CR-09",
+   "name": "Vikram",
+   "handle": "@vikram.fiddles",
+   "tier": "Near-influencer",
+   "followers": "250K",
+   "goal": "Monetisation",
+   "lang": "Instrumental, short English text",
+   "src": "Observed · 140 reels · high",
+   "thesis": "Virtuoso who makes Carnatic music feel current to film-music fans.",
+   "core": [
+    "Instant film hook",
+    "Raga reveal",
+    "Virtuoso playing",
+    "Minimal words"
+   ],
+   "never": [
+    "Disrespecting gurus or senior artists"
+   ],
+   "off": [
+    "Comedy skits",
+    "Talking heads without the violin",
+    "Trending audio"
+   ],
+   "skills": [
+    "instrument",
+    "editing",
+    "guest"
+   ],
+   "effort": 3,
+   "boundary": [
+    "skit",
+    "politic",
+    "lip-sync",
+    "lip sync"
+   ],
+   "sig": [
+    "SIG-01",
+    "SIG-02",
+    "SIG-03",
+    "SIG-07",
+    "SIG-10",
+    "SIG-12",
+    "SIG-16",
+    "SIG-19"
+   ],
+   "perf": "Median 300K views · share-heavy",
+   "insider": "Insider"
+  },
+  {
+   "id": "CR-10",
+   "name": "Priya",
+   "handle": "@priya.roots.and.routes",
+   "tier": "Near-influencer",
+   "followers": "150K",
+   "goal": "Community",
+   "lang": "English with Tamil phrases",
+   "src": "Observed · 120 reels · high",
+   "thesis": "Documents her children's connection to their roots; reflective, funny, honest.",
+   "core": [
+    "Kids' honest reactions",
+    "Reflective voiceover",
+    "Ends with a question"
+   ],
+   "never": [
+    "Kids' faces in distress",
+    "Mocking locals or NRIs"
+   ],
+   "off": [
+    "Comedy skits",
+    "Fashion get-ready"
+   ],
+   "skills": [
+    "explaining",
+    "location_shoot"
+   ],
+   "effort": 2,
+   "boundary": [
+    "school name",
+    "child's school",
+    "home address",
+    "mock"
+   ],
+   "sig": [
+    "SIG-01",
+    "SIG-02",
+    "SIG-04",
+    "SIG-12",
+    "SIG-14",
+    "SIG-16",
+    "SIG-17",
+    "SIG-19"
+   ],
+   "perf": "Median 140K views · comment-heavy",
+   "insider": "Diaspora"
+  }
+ ],
+ "signals": [
+  [
+   "SIG-01",
+   "Hook under 1.5s with on-screen text",
+   "Craft",
+   "Shares",
+   1.57,
+   "Active"
+  ],
+  [
+   "SIG-02",
+   "Loop ending that returns to the opening frame",
+   "Craft",
+   "Views",
+   1.43,
+   "Active"
+  ],
+  [
+   "SIG-03",
+   "Concert clip under 20s, raga named on screen",
+   "Content",
+   "Saves",
+   1.65,
+   "Active"
+  ],
+  [
+   "SIG-04",
+   "Kutcheri etiquette for a first-timer",
+   "Format",
+   "Saves",
+   1.94,
+   "Active"
+  ],
+  [
+   "SIG-05",
+   "Sabha canteen tasting reel, no twist",
+   "Content",
+   "Shares",
+   1.15,
+   "Fading"
+  ],
+  [
+   "SIG-06",
+   "Know-it-all rasika character skit",
+   "Format",
+   "Shares",
+   2.32,
+   "Active"
+  ],
+  [
+   "SIG-07",
+   "Behind the scenes before a young artist's debut",
+   "Content",
+   "Follows",
+   1.97,
+   "Active"
+  ],
+  [
+   "SIG-08",
+   "Silk saree 'getting ready for the sabha'",
+   "Content",
+   "Views",
+   1.01,
+   "Weak"
+  ],
+  [
+   "SIG-09",
+   "Trending audio over concert footage",
+   "Audio",
+   "Views",
+   0.98,
+   "Weak"
+  ],
+  [
+   "SIG-10",
+   "Carnatic phrase vs film song in the same raga",
+   "Format",
+   "Shares",
+   2.1,
+   "Active"
+  ],
+  [
+   "SIG-11",
+   "Margazhi kolam time-lapse at dawn",
+   "Content",
+   "Views",
+   0.93,
+   "Fading"
+  ],
+  [
+   "SIG-12",
+   "Posted 2 to 3 days before a moment's peak",
+   "Timing",
+   "Views",
+   1.23,
+   "Active"
+  ],
+  [
+   "SIG-13",
+   "Sunday early-morning posting",
+   "Timing",
+   "Views",
+   1.01,
+   "Weak"
+  ],
+  [
+   "SIG-14",
+   "Diaspora visitor's 'first December season'",
+   "Content",
+   "Comments",
+   1.85,
+   "Emerging"
+  ],
+  [
+   "SIG-15",
+   "'Economics of the season' explainer",
+   "Content",
+   "Saves",
+   1.8,
+   "Emerging"
+  ],
+  [
+   "SIG-16",
+   "Duet or collaboration with a performing artist",
+   "Format",
+   "Follows",
+   1.55,
+   "Active"
+  ],
+  [
+   "SIG-17",
+   "Tamil-first audio with English captions",
+   "Craft",
+   "Reach",
+   1.49,
+   "Active"
+  ],
+  [
+   "SIG-18",
+   "Bharatanatyam on a Carnatic piece, modern twist",
+   "Content",
+   "Shares",
+   1.52,
+   "Emerging"
+  ],
+  [
+   "SIG-19",
+   "Debate prompt in the caption",
+   "Craft",
+   "Comments",
+   1.48,
+   "Active"
+  ],
+  [
+   "SIG-20",
+   "First-person 'my first kutcheri'",
+   "Format",
+   "Follows",
+   1.42,
+   "Active"
+  ]
+ ],
+ "moments": [
+  {
+   "id": "MOM-01",
+   "name": "Season schedules announced",
+   "win": "15 Nov – 5 Dec",
+   "peak": "1 Dec",
+   "phase": "Pre",
+   "sat": "Low",
+   "status": "approved",
+   "aud": "Rasikas, students, families planning visits",
+   "linked": [
+    "SIG-04",
+    "SIG-12",
+    "SIG-15",
+    "SIG-19"
+   ],
+   "sens": [
+    "Do not rank or disparage real artists or sabhas"
+   ],
+   "over": [
+    "Reposting the schedule poster with no take"
+   ]
+  },
+  {
+   "id": "MOM-02",
+   "name": "Season opening week",
+   "win": "1 – 14 Dec",
+   "peak": "8 Dec",
+   "phase": "Opening",
+   "sat": "Medium",
+   "status": "approved",
+   "aud": "Everyone in the scene, first-time visitors",
+   "linked": [
+    "SIG-01",
+    "SIG-02",
+    "SIG-12",
+    "SIG-17",
+    "SIG-20"
+   ],
+   "sens": [
+    "Inaugurations and lamp-lighting are devotional"
+   ],
+   "over": [
+    "Generic 'the season is here' montage"
+   ]
+  },
+  {
+   "id": "MOM-03",
+   "name": "Sabha canteen openings",
+   "win": "1 – 31 Dec",
+   "peak": "15 Dec",
+   "phase": "Opening and peak",
+   "sat": "High",
+   "status": "approved",
+   "aud": "Foodies, visitors, rasikas between concerts",
+   "linked": [
+    "SIG-05",
+    "SIG-12",
+    "SIG-14",
+    "SIG-15",
+    "SIG-19"
+   ],
+   "sens": [
+    "Do not caricature the communities linked with the canteens or their food",
+    "No real caterer named negatively"
+   ],
+   "over": [
+    "Plain tasting reel with a rating out of 10",
+    "'Best canteen this season' ranking"
+   ],
+   "needs": [
+    [
+     "Rasikas between concerts",
+     "What can I eat in a 40-minute gap?",
+     5,
+     3,
+     "CR-07"
+    ],
+    [
+     "Food lovers",
+     "Who actually cooks for the season?",
+     4,
+     2,
+     "CR-08"
+    ],
+    [
+     "First-time visitors",
+     "How does the token counter work?",
+     4,
+     2,
+     "CR-03"
+    ],
+    [
+     "Diaspora families",
+     "How do I get my kids through a leaf meal?",
+     3,
+     2,
+     "CR-10"
+    ],
+    [
+     "Music fans",
+     "What did I miss while I was in the queue?",
+     3,
+     1,
+     "CR-09"
+    ],
+    [
+     "Office workers",
+     "Can I do the season on a workday lunch?",
+     3,
+     2,
+     "CR-04"
+    ]
+   ]
+  },
+  {
+   "id": "MOM-04",
+   "name": "Margazhi begins: kolam mornings and bhajans",
+   "win": "16 Dec – 13 Jan",
+   "peak": "16 Dec",
+   "phase": "Peak",
+   "sat": "High",
+   "status": "approved",
+   "aud": "Tamil households, devotees",
+   "linked": [
+    "SIG-11",
+    "SIG-13",
+    "SIG-17",
+    "SIG-12"
+   ],
+   "sens": [
+    "Devotional: no mockery of rituals or deities"
+   ],
+   "over": [
+    "Kolam time-lapse at dawn"
+   ]
+  },
+  {
+   "id": "MOM-05",
+   "name": "Debut and young-artist concerts",
+   "win": "1 – 31 Dec",
+   "peak": "20 Dec",
+   "phase": "Peak",
+   "sat": "Low",
+   "status": "approved",
+   "aud": "Students, parents, teachers",
+   "linked": [
+    "SIG-03",
+    "SIG-07",
+    "SIG-10",
+    "SIG-16",
+    "SIG-18",
+    "SIG-20"
+   ],
+   "sens": [
+    "Young performers are not to be mocked or compared harshly"
+   ],
+   "over": [
+    "Proud-parent clip with no context"
+   ]
+  },
+  {
+   "id": "MOM-06",
+   "name": "Diaspora visitors arrive",
+   "win": "15 Dec – 5 Jan",
+   "peak": "24 Dec",
+   "phase": "Peak",
+   "sat": "Medium",
+   "status": "approved",
+   "aud": "Diaspora families, NRI visitors, hosts",
+   "linked": [
+    "SIG-14",
+    "SIG-04",
+    "SIG-19",
+    "SIG-17"
+   ],
+   "sens": [
+    "No 'NRI' mockery that turns into contempt"
+   ],
+   "over": [
+    "Airport arrival reel",
+    "'Things NRIs say' list"
+   ]
+  },
+  {
+   "id": "MOM-07",
+   "name": "Headline-concert seat rush",
+   "win": "15 – 31 Dec",
+   "peak": "25 Dec",
+   "phase": "Peak",
+   "sat": "Medium",
+   "status": "approved",
+   "aud": "Rasikas, regulars, first-timers",
+   "linked": [
+    "SIG-06",
+    "SIG-12",
+    "SIG-15",
+    "SIG-19",
+    "SIG-04"
+   ],
+   "sens": [
+    "No ridicule of named senior artists"
+   ],
+   "over": [
+    "'Housefull' board photo"
+   ]
+  },
+  {
+   "id": "MOM-08",
+   "name": "Christmas and New Year's Eve",
+   "win": "24 Dec – 1 Jan",
+   "peak": "31 Dec",
+   "phase": "Competing",
+   "sat": "High",
+   "status": "approved",
+   "aud": "General audience",
+   "linked": [
+    "SIG-01",
+    "SIG-02",
+    "SIG-19"
+   ],
+   "sens": [
+    "Respect for all festivals"
+   ],
+   "over": [
+    "Year-in-review montage"
+   ]
+  },
+  {
+   "id": "MOM-09",
+   "name": "Season wind-down into Pongal",
+   "win": "1 – 15 Jan",
+   "peak": "14 Jan",
+   "phase": "Tail",
+   "sat": "Medium",
+   "status": "approved",
+   "aud": "Tamil families",
+   "linked": [
+    "SIG-11",
+    "SIG-12",
+    "SIG-17"
+   ],
+   "sens": [
+    "Pongal rituals are devotional"
+   ],
+   "over": [
+    "Generic Pongal wishes post"
+   ]
+  },
+  {
+   "id": "MOM-10",
+   "name": "Thyagaraja Aradhana at Thiruvaiyaru",
+   "win": "5 – 20 Jan",
+   "peak": "10 Jan",
+   "phase": "Post",
+   "sat": "Low",
+   "status": "approved",
+   "aud": "Insiders, devotees, students",
+   "linked": [
+    "SIG-03",
+    "SIG-07",
+    "SIG-10"
+   ],
+   "sens": [
+    "Devotional and commemorative: no humour at the composer's or the ritual's expense"
+   ],
+   "over": [
+    "Wide crowd shot with no context"
+   ]
+  },
+  {
+   "id": "MOM-11",
+   "name": "Jailer 2 fever meets the season",
+   "win": "1 – 20 Dec",
+   "peak": "6 Dec",
+   "phase": "Crossover",
+   "sat": "Low",
+   "status": "pending",
+   "scout": "S-01",
+   "aud": "Film fans new to kutcheris, music students, families, office crowd, diaspora kids",
+   "ctx": "Jailer 2 opened in cinemas on 15 Oct and has streamed on Prime Video since 12 Nov. Search data only sees the crowded side: BGM covers, OTT reviews, lyrics. A scout heard what is about to happen: a wedding nadaswaram troupe is rehearsing the theme in a Carnatic raga to play at an opening-week procession on Sunday 6 Dec.",
+   "linked": [
+    "SIG-10",
+    "SIG-16",
+    "SIG-04",
+    "SIG-14",
+    "SIG-15",
+    "SIG-18",
+    "SIG-06"
+   ],
+   "sens": [
+    "Rights: no film audio, clips or lip-sync to the soundtrack. Play, sing or act your own version, credited",
+    "No ridicule of the film, its cast, composer or any named artist; homage, not mockery",
+    "A raga claim is shown only after a musician verifies it",
+    "Crowds at the 6 Dec procession: follow police and temple guidance, film only with the troupe's and organisers' permission, never block the street"
+   ],
+   "over": [
+    "Slow-motion 'mass entry' with the film's audio",
+    "Dialogue dubbing reel"
+   ],
+   "needs": [
+    [
+     "Music students",
+     "Is the Jailer 2 hook in a Carnatic raga?",
+     5,
+     2,
+     "CR-09"
+    ],
+    [
+     "Film fans new to kutcheris",
+     "Which concert should a Jailer 2 fan try first?",
+     4,
+     1,
+     "CR-02"
+    ],
+    [
+     "Diaspora parents",
+     "My kids know Rajini, not ragas. How do I bridge it?",
+     3,
+     1,
+     "CR-10"
+    ],
+    [
+     "Families",
+     "Fourth rewatch at home, or take Paati to the concert?",
+     3,
+     2,
+     "CR-05"
+    ],
+    [
+     "Young salaried",
+     "Theatre, Prime or a kutcheri: what is my December worth?",
+     3,
+     2,
+     "CR-07"
+    ],
+    [
+     "Office crowd",
+     "Everyone's in 'mass' mode at work this month",
+     3,
+     3,
+     "CR-04"
+    ],
+    [
+     "Dance students",
+     "Can a margam carry mass-entry energy?",
+     2,
+     2,
+     "CR-06"
+    ],
+    [
+     "Food lovers",
+     "What do temple musicians eat before a dawn procession?",
+     2,
+     1,
+     "CR-08"
+    ]
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "no_mock_deity",
+   "p": "\\bmock\\w*\\b.{0,40}\\b(god|gods|deity|deities|ritual|prayer|pooja|puja)\\b",
+   "r": "No mocking of deities or rituals",
+   "scope": "season"
+  },
+  {
+   "id": "no_caste_stereotype",
+   "p": "\\b(caste|brahmin|iyer|iyengar|maami accent|mami accent)\\b",
+   "r": "No caste-coded stereotypes",
+   "scope": "season"
+  },
+  {
+   "id": "no_ridicule_named_artist",
+   "p": "\\b(roast|ridicul\\w*|mock\\w*)\\b.{0,40}\\b(vidwan|vidushi|singer|singers|violinist|artist)\\b",
+   "r": "No ridicule of real, named artists",
+   "scope": "season"
+  },
+  {
+   "id": "no_caterer_negative",
+   "p": "\\b(worst|terrible|overpriced|rip ?off|scam)\\b.{0,60}\\b(canteen|caterer|kitchen|mess)\\b",
+   "r": "No real caterer named negatively",
+   "scope": "MOM-03"
+  },
+  {
+   "id": "no_film_audio",
+   "p": "\\b(lip[- ]?sync\\w*|original (audio|soundtrack|track)|film clip|movie clip|scene from the film|dub(bing)? the dialogue)\\b",
+   "r": "Rights: no film audio, clips or lip-sync; perform your own version",
+   "scope": "MOM-11"
+  },
+  {
+   "id": "no_film_ridicule",
+   "p": "\\b(mock\\w*|roast\\w*|troll\\w*|ridicul\\w*)\\b.{0,40}\\b(rajini\\w*|superstar|anirudh|nelson|the film|jailer)\\b",
+   "r": "No ridicule of the film, its cast or composer",
+   "scope": "MOM-11"
+  }
+ ],
+ "pendingRule": {
+  "id": "no_hall_filming",
+  "p": "\\b(film\\w*|record\\w*|shoot\\w*) (inside|in) the (hall|auditorium)\\b",
+  "r": "No filming inside the hall during a performance without the sabha's permission",
+  "scope": "season"
+ },
+ "scout": [
+  {
+   "id": "S-01",
+   "scoutId": "SC-01",
+   "who": "Lakshmi R. · lives by the Kapaleeshwarar temple tank, Mylapore",
+   "when": "29 Nov, 7:10 pm",
+   "type": "New moment",
+   "status": "pending",
+   "voice": "Tamil voice note · 0:22 · transcribed",
+   "note": "The nadaswaram troupe that plays at all the weddings here is practising the Jailer 2 theme every evening by the tank, but in a Carnatic raga. They say they will play it at a sabha's opening-week procession next Sunday, 6 Dec. Two music students asked me which raga it is.",
+   "claim": "The troupe will play the Jailer 2 theme at the 6 Dec procession",
+   "tags": [
+    "Human intuition: ground observation + hunch",
+    "Place: Kapaleeshwarar tank, Mylapore",
+    "Moment: Jailer 2 × December season",
+    "Topic: film theme in a Carnatic raga",
+    "Audience: music students, film fans, families, city explorers",
+    "Language: Tamil"
+   ],
+   "corrob": [
+    "Karthik S. (scout, Alwarpet) heard the same troupe rehearsing on 30 Nov",
+    "The troupe's own Instagram story shows a rehearsal clip, 30 Nov",
+    "S-05: kids in a canteen queue doing the film's dialogue for their grandparents"
+   ],
+   "search": {
+    "terms": [
+     "jailer 2 bgm",
+     "jailer 2 songs",
+     "jailer 2 ott release",
+     "jailer 2 violin cover",
+     "jailer 2 review"
+    ],
+    "interest": "Very high",
+    "videos": "Very high",
+    "verdict": "Crowded"
+   },
+   "intuition": {
+    "angles": [
+     [
+      "Which raga is the theme in?",
+      "Music students, the week before the procession"
+     ],
+     [
+      "Where and when can I hear the nadaswaram version?",
+      "Families and city explorers, timings and safe spots"
+     ],
+     [
+      "Why do temple musicians play film songs?",
+      "The culture and story behind it"
+     ]
+    ],
+    "interest": "Just starting",
+    "videos": "Almost none",
+    "verdict": "Fresh"
+   },
+   "panel": [
+    [
+     "Jailer 2 BGM on violin",
+     7
+    ],
+    [
+     "The Jailer 2 theme goes Carnatic: 6 days with a nadaswaram troupe",
+     23
+    ]
+   ],
+   "timing": [
+    [
+     "7 days before",
+     "Note checked, tagged, matched. Vikram's series starts."
+    ],
+    [
+     "6 to 2 days before",
+     "Daily episodes; Arjun's story on why temple musicians play film songs."
+    ],
+    [
+     "6 Dec, dawn",
+     "Senthil's troupe breakfast and the procession itself."
+    ],
+    [
+     "After 6 Dec",
+     "Results scored; Lakshmi's trust updates."
+    ]
+   ],
+   "proposal": "Create MOM-11 'Jailer 2 fever meets the season' (1–20 Dec, peak 6 Dec). Keep every search signal and add this note as an intuition signal on top. Add rights and crowd-safety rules and a raga-verification step.",
+   "facts": [
+    "Jailer 2 opened in cinemas on 15 Oct 2026 and has streamed on Prime Video since 12 Nov",
+    "Sun TV Network has taken CSK to the Madras High Court over unauthorised use of the franchise's songs and dialogues, so film audio is a real rights risk"
+   ],
+   "merged": [
+    "S-05"
+   ]
+  },
+  {
+   "id": "S-02",
+   "scoutId": "SC-01",
+   "who": "Lakshmi R. · scout, T. Nagar",
+   "when": "1 Dec, 8:40 am",
+   "type": "Overused angle",
+   "status": "pending",
+   "note": "First canteen opened this morning at a T. Nagar sabha. By 11 there were four food accounts filming the same 'tasting with a score out of 10'. Queue is longest from 12:15 to 1:00.",
+   "proposal": "Confirm SIG-05 (canteen tasting reel) as fading for MOM-03 and add 'score out of 10' to its overused angles. Note the 12:15–1:00 rush as a facet."
+  },
+  {
+   "id": "S-03",
+   "scoutId": "SC-03",
+   "who": "Karthik S. · scout, Alwarpet",
+   "when": "30 Nov, 6:30 pm",
+   "type": "New rule",
+   "status": "pending",
+   "note": "Volunteers at two halls are asking people to stop filming during concerts. One announcement before every slot.",
+   "proposal": "Add a season rule: no filming inside the hall during a performance without the sabha's permission. Every idea is re-checked against it."
+  },
+  {
+   "id": "S-04",
+   "scoutId": "SC-03",
+   "who": "Karthik S. · scout, airport and hotels",
+   "when": "28 Nov, 9:15 pm",
+   "type": "Moment change",
+   "status": "pending",
+   "note": "The diaspora families I spoke to land after US schools close, mostly 18 to 20 Dec. Very few before.",
+   "proposal": "Move the MOM-06 window start from 15 Dec to 18 Dec, and the peak from 24 Dec to 26 Dec."
+  },
+  {
+   "id": "S-05",
+   "scoutId": "SC-01",
+   "who": "Lakshmi R. · scout, Mylapore",
+   "when": "1 Dec, 1:05 pm",
+   "type": "Evidence",
+   "status": "merged",
+   "note": "Kids in the canteen queue were doing the Jailer 2 interval dialogue for their grandparents. Adds weight to S-01.",
+   "proposal": "Merged into S-01 as evidence."
+  }
+ ],
+ "ideas": {
+  "MOM-03": {
+   "CR-09": [
+    [
+     "Canteen-table jugalbandi",
+     "After her evening slot, a young season vocalist hums a phrase across the canteen table and Vikram answers on violin, call and response, before both land on a film hook in the same raga. The raga name reveals in white at the end.",
+     [
+      "SIG-16",
+      "SIG-10",
+      "SIG-01"
+     ],
+     "on_brand",
+     "young artist duet raga reveal"
+    ],
+    [
+     "Green room, 20 minutes to debut",
+     "Vikram accompanies a young vocalist on her first sabha concert and films the quiet warm-up: tuning together, one shared phrase, the guru's blessing shown with respect. Ends on the first phrase from the stage with the raga named.",
+     [
+      "SIG-07",
+      "SIG-16",
+      "SIG-03"
+     ],
+     "on_brand",
+     "debut green room warm-up"
+    ],
+    [
+     "One raga, three film songs: which owns it?",
+     "Three film hooks from different decades that live in the same raga, then the Carnatic phrase that ties them together. The caption asks which film song captures the raga best, with no composer or singer ranked.",
+     [
+      "SIG-10",
+      "SIG-19",
+      "SIG-01"
+     ],
+     "on_brand",
+     "three film songs one raga"
+    ],
+    [
+     "My evening slot, gate to stage",
+     "A wordless walk through Vikram's own concert day: arriving at the sabha, a quick canteen tiffin with his accompanists, tuning backstage, the first bow. Closes on a 15-second live phrase with the raga in white.",
+     [
+      "SIG-12",
+      "SIG-03",
+      "SIG-01"
+     ],
+     "stretch",
+     "own concert day walk-through"
+    ],
+    [
+     "If you were in the canteen queue at 7:40",
+     "An under-20-second clip of the best phrase from that night's concert, recorded in the hall from his seat, for everyone who stepped out for tiffin and missed it. Raga named on screen; returns to its opening note.",
+     [
+      "SIG-03",
+      "SIG-02",
+      "SIG-01"
+     ],
+     "on_brand",
+     "missed phrase catch-up clip"
+    ],
+    [
+     "Comment a film song, get its raga before the 15th",
+     "A season-special run of Same Raga, Different World built from viewer requests. Each reply clip opens on the requester's comment and ends on the raga name.",
+     [
+      "SIG-12",
+      "SIG-19",
+      "SIG-10",
+      "SIG-01"
+     ],
+     "on_brand",
+     "viewer requests film song raga"
+    ],
+    [
+     "A song for the canteen crew",
+     "With permission, at closing time, Vikram plays a film melody for the cooks and servers as they stack the last leaves, then turns it into its raga. No caterer named; loops back to the first stacked leaf.",
+     [
+      "SIG-02",
+      "SIG-01",
+      "SIG-10"
+     ],
+     "stretch",
+     "thank-you song for cooks"
+    ],
+    [
+     "The piece I played at my debut",
+     "The same short piece from his first sabha concert, split-screen with an old photo; captions recall the meal his guru bought him afterwards.",
+     [
+      "SIG-01",
+      "SIG-07"
+     ],
+     "stretch",
+     "own debut piece tribute"
+    ],
+    [
+     "Same Raga, Different World: December Special",
+     "Long-form studio episode: Vikram and a young season artist take six film songs back to their ragas, each followed by a short Carnatic passage played live.",
+     [
+      "SIG-16",
+      "SIG-10",
+      "SIG-12"
+     ],
+     "on_brand",
+     "long-form film-to-raga episode"
+    ],
+    [
+     "Keeping a violin in tune through December",
+     "What lives in his violin case for a month of concerts in Chennai humidity, the same phrase before and after each fix. Suits a strings-brand partnership.",
+     [
+      "SIG-01",
+      "SIG-19"
+     ],
+     "stretch",
+     "violin care in humidity"
+    ]
+   ],
+   "CR-08": [
+    [
+     "The cook who has fed thirty Decembers",
+     "A veteran head cook, with consent, tells the season through the dishes he has made for it: person, history, dish, reflection.",
+     [
+      "SIG-01",
+      "SIG-17",
+      "SIG-12",
+      "SIG-19"
+     ],
+     "on_brand",
+     "veteran cook profile"
+    ],
+    [
+     "The night before the first leaf",
+     "Senthil stays with the kitchen team the night before a canteen opens: first batter ground, stoves lit for a trial batch.",
+     [
+      "SIG-01",
+      "SIG-17",
+      "SIG-02"
+     ],
+     "on_brand",
+     "kitchen night before opening"
+    ],
+    [
+     "Where the leaves come from",
+     "Thousands of banana leaves traced from the canteen table back to the wholesale market and the vendor who supplies them. Ends on a fresh leaf.",
+     [
+      "SIG-02",
+      "SIG-01",
+      "SIG-17",
+      "SIG-12"
+     ],
+     "on_brand",
+     "banana leaf supply chain"
+    ],
+    [
+     "One family, one table, every December",
+     "Three generations who keep the same canteen ritual, told through what they eat between concerts and why.",
+     [
+      "SIG-17",
+      "SIG-01",
+      "SIG-19",
+      "SIG-12"
+     ],
+     "stretch",
+     "three-generation canteen ritual"
+    ]
+   ],
+   "CR-07": [
+    [
+     "Where Does the Money Go? The tiffin plate",
+     "One canteen tiffin plate broken into cost parts: ingredients, gas, cooks, stall fee, margin. Rough, labelled estimates; no caterer named.",
+     [
+      "SIG-15",
+      "SIG-01",
+      "SIG-17"
+     ],
+     "on_brand",
+     "tiffin plate cost breakdown"
+    ],
+    [
+     "Budget a whole December of concerts and canteens",
+     "A month plan for a fresher on a typical starting salary: free and ticketed concerts, canteens, transport, one splurge. Ends on one number to set aside.",
+     [
+      "SIG-12",
+      "SIG-01",
+      "SIG-19",
+      "SIG-17"
+     ],
+     "on_brand",
+     "fresher december budget"
+    ],
+    [
+     "The real cost of a free morning concert",
+     "Auto, parking, tiffin, a second coffee: still one of the best-value outings in the city, and how to keep it that way.",
+     [
+      "SIG-01",
+      "SIG-02",
+      "SIG-17"
+     ],
+     "on_brand",
+     "cost of free concert outing"
+    ],
+    [
+     "Splitting the canteen bill with friends",
+     "Three fair ways to split one table's mixed orders, with the UPI maths on screen.",
+     [
+      "SIG-19",
+      "SIG-01",
+      "SIG-17"
+     ],
+     "on_brand",
+     "splitting canteen bill"
+    ]
+   ],
+   "CR-10": [
+    [
+     "Why do we eat on a leaf, Paati?",
+     "At their first canteen meal the younger one asks why food is on a leaf; Paati answers in Tamil while the kids work out where to start.",
+     [
+      "SIG-17",
+      "SIG-01",
+      "SIG-19"
+     ],
+     "on_brand",
+     "kids first leaf meal"
+    ],
+    [
+     "Ordering in Tamil at the token counter",
+     "Her eight-year-old practises 'rendu dosai, oru coffee' through the queue and orders alone for the first time.",
+     [
+      "SIG-01",
+      "SIG-12",
+      "SIG-19"
+     ],
+     "on_brand",
+     "kid orders in tamil"
+    ],
+    [
+     "First December season, in their words",
+     "At bedtime each kid says the one thing they will tell friends in New Jersey about the season.",
+     [
+      "SIG-14",
+      "SIG-01",
+      "SIG-19"
+     ],
+     "on_brand",
+     "kids first season reactions"
+    ],
+    [
+     "Same canteen queue, thirty years apart",
+     "Recreating an old photo of her at seven in a canteen queue, now holding her own child's hand. Loops back to the old photo.",
+     [
+      "SIG-02",
+      "SIG-01",
+      "SIG-19"
+     ],
+     "on_brand",
+     "photo recreation thirty years"
+    ]
+   ],
+   "CR-04": [
+    [
+     "HR Says: Canteen Leave Policy v2.0",
+     "HR announces a December 'canteen half-day' policy with a queue-time cap; the manager asks serious questions while the intern has applied for every weekday.",
+     [
+      "SIG-01",
+      "SIG-12",
+      "SIG-17",
+      "SIG-19"
+     ],
+     "on_brand",
+     "hr canteen leave policy"
+    ],
+    [
+     "Stand-up meeting: everyone is blocked",
+     "Every team member's blocker is the same: waiting in a queue. Cuts back to 'Any blockers?' so it loops forever.",
+     [
+      "SIG-02",
+      "SIG-01",
+      "SIG-17"
+     ],
+     "on_brand",
+     "standup everyone blocked queue"
+    ],
+    [
+     "One parcel request becomes an RFP",
+     "A parcel run to the sabha canteen grows into vendor evaluation and approval matrices. 'Per my last mail, it is now a procurement process.'",
+     [
+      "SIG-01",
+      "SIG-17",
+      "SIG-19"
+     ],
+     "on_brand",
+     "parcel request becomes procurement"
+    ],
+    [
+     "Varadhan cannot leave office mode",
+     "Inside a sabha canteen, Varadhan handles the queue like an escalation; a calm elder replies 'Noted, will revert'.",
+     [
+      "SIG-01",
+      "SIG-17"
+     ],
+     "stretch",
+     "office jargon in real queue"
+    ]
+   ],
+   "CR-05": [
+    [
+     "Paati Reviews: the canteen parcel",
+     "Paati finds a fault in every dish, then quietly finishes the lot: 'Paati approved!' No caterer named, no score.",
+     [
+      "SIG-01",
+      "SIG-12",
+      "SIG-17"
+     ],
+     "on_brand",
+     "paati judges canteen parcel"
+    ],
+    [
+     "Amma's kutcheri day battle plan",
+     "Amma plans the family's concert outing like a general; every plan falls apart and she is already seated with tokens.",
+     [
+      "SIG-01",
+      "SIG-12",
+      "SIG-17"
+     ],
+     "on_brand",
+     "amma concert day battle plan"
+    ],
+    [
+     "Chithi knows everything about the season",
+     "The visiting aunt explains everything; Paati ends it with one line about who took Chithi to her first concert.",
+     [
+      "SIG-06",
+      "SIG-01",
+      "SIG-19"
+     ],
+     "on_brand",
+     "know-it-all aunt"
+    ],
+    [
+     "Who's paying? The canteen counter fight",
+     "Everyone grabs for the bill until Paati quietly pays from her coin purse. Loops back to the grab.",
+     [
+      "SIG-02",
+      "SIG-01",
+      "SIG-19"
+     ],
+     "on_brand",
+     "family bill fight"
+    ]
+   ],
+   "CR-01": [
+    [
+     "A kutcheri is served like a sabha meal",
+     "The order of a leaf meal mapped onto a concert: varnam as opener, the main kriti as centrepiece, tillana as payasam. Each course gets a few seconds of her singing.",
+     [
+      "SIG-01",
+      "SIG-19",
+      "SIG-12"
+     ],
+     "on_brand",
+     "concert structure as meal"
+    ],
+    [
+     "Keeping talam in the canteen queue",
+     "Only her hand keeping adi talam, token in the other hand; audio from her practice room. Loops to the first beat.",
+     [
+      "SIG-02",
+      "SIG-01",
+      "SIG-12"
+     ],
+     "on_brand",
+     "talam in the queue"
+    ],
+    [
+     "Three ragas for your canteen wait",
+     "Ten seconds each of three ragas, named on screen, with one line on what to listen for.",
+     [
+      "SIG-01",
+      "SIG-12",
+      "SIG-19",
+      "SIG-02"
+     ],
+     "on_brand",
+     "listening guide for the wait"
+    ],
+    [
+     "The film song everyone hums in the queue",
+     "A few lines of a well-loved film song, then the Carnatic phrase in the same raga, named on screen.",
+     [
+      "SIG-10",
+      "SIG-01",
+      "SIG-17",
+      "SIG-19"
+     ],
+     "stretch",
+     "film song hummed in queue"
+    ]
+   ],
+   "CR-02": [
+    [
+     "The canteen-table post-match analysis",
+     "A cricket-analyst debrief newcomers can run over tiffin: main raga, centrepiece, the one moment to replay.",
+     [
+      "SIG-01",
+      "SIG-02",
+      "SIG-12"
+     ],
+     "on_brand",
+     "post-concert debrief"
+    ],
+    [
+     "What to say when the uncle asks 'what raga?'",
+     "Three honest, graceful answers for newcomers at shared canteen tables.",
+     [
+      "SIG-01",
+      "SIG-04",
+      "SIG-19"
+     ],
+     "on_brand",
+     "answering what raga at table"
+    ],
+    [
+     "Your December as a spreadsheet",
+     "A planning sheet from 18 seasons of notebooks: which slots, how long concerts run, where a canteen break fits.",
+     [
+      "SIG-12",
+      "SIG-01",
+      "SIG-19",
+      "SIG-04"
+     ],
+     "on_brand",
+     "season plan spreadsheet"
+    ],
+    [
+     "18 Decembers of tiffin, from my own receipts",
+     "His own labelled spends since 2008, charted: what a December of listening has cost one regular.",
+     [
+      "SIG-15",
+      "SIG-01",
+      "SIG-19",
+      "SIG-12"
+     ],
+     "stretch",
+     "personal spend over years"
+    ]
+   ],
+   "CR-03": [
+    [
+     "The type on the canteen menu board",
+     "Reading a canteen menu board like a poster: hand-lettered strokes, Tamil and English side by side.",
+     [
+      "SIG-01",
+      "SIG-12",
+      "SIG-19"
+     ],
+     "on_brand",
+     "menu board typography"
+    ],
+    [
+     "The token counter is great UX",
+     "The token system as an interface: one counter, a clear sequence, paper tokens as state.",
+     [
+      "SIG-01",
+      "SIG-19",
+      "SIG-12"
+     ],
+     "on_brand",
+     "token counter as ux"
+    ],
+    [
+     "A leaf meal as a colour palette",
+     "Shot from above, each item sampled into a colour chip and named; folds back into the leaf.",
+     [
+      "SIG-01",
+      "SIG-02"
+     ],
+     "on_brand",
+     "leaf meal colour palette"
+    ],
+    [
+     "A first-timer's map of a canteen visit",
+     "An illustrated map: entrance, token, queue, table, hand-wash, where the plates go.",
+     [
+      "SIG-12",
+      "SIG-01",
+      "SIG-02"
+     ],
+     "on_brand",
+     "first-timer canteen map"
+    ]
+   ],
+   "CR-06": [
+    [
+     "The tillana for the interval",
+     "A tillana excerpt reimagined with beat-synced cuts for rasikas stepping out between concerts. Loops to the opening pose.",
+     [
+      "SIG-01",
+      "SIG-02",
+      "SIG-12",
+      "SIG-17"
+     ],
+     "on_brand",
+     "tillana for the interval"
+    ],
+    [
+     "Her debut week: costume, salangai, first pose",
+     "Behind the scenes of a friend's December debut, told through the week before.",
+     [
+      "SIG-07",
+      "SIG-01",
+      "SIG-12"
+     ],
+     "on_brand",
+     "friend debut week"
+    ],
+    [
+     "Varnam jathi, new pulse",
+     "A jathi in full classical technique with a modern percussion layer added in the edit.",
+     [
+      "SIG-18",
+      "SIG-02",
+      "SIG-17"
+     ],
+     "on_brand",
+     "jathi with modern percussion"
+    ],
+    [
+     "Jathi call and response with a young mridangist",
+     "A short phrase answered in footwork, trading until one shared final beat.",
+     [
+      "SIG-02",
+      "SIG-12",
+      "SIG-17"
+     ],
+     "stretch",
+     "mridangist call and response"
+    ]
+   ]
+  },
+  "MOM-11": {
+   "CR-09": [
+    [
+     "The Jailer 2 hook, played as a kriti",
+     "Vikram plays his own violin version of the film's main hook, then slides into the Carnatic phrase it sits closest to. The raga name appears only after a second musician confirms it. Text hook at 0.8s: 'Is the Jailer 2 hook secretly Carnatic?'",
+     [
+      "SIG-10",
+      "SIG-01",
+      "SIG-12"
+     ],
+     "on_brand",
+     "film hook to raga reveal"
+    ],
+    [
+     "Comment the Jailer 2 song, I'll find its raga",
+     "Viewers name a song from the soundtrack; Vikram answers each with a short violin reply and the verified raga. Each reply opens on the comment.",
+     [
+      "SIG-19",
+      "SIG-10",
+      "SIG-01"
+     ],
+     "on_brand",
+     "viewer requests jailer song raga"
+    ],
+    [
+     "The Jailer 2 theme goes Carnatic: 6 days with a nadaswaram troupe",
+     "A short daily series from the troupe's first rehearsal by the temple tank to the 6 Dec procession, with Vikram learning their arrangement and trading phrases on violin. Starts now, while nobody else has the story.",
+     [
+      "SIG-16",
+      "SIG-10",
+      "SIG-12"
+     ],
+     "stretch",
+     "daily series with nadaswaram troupe"
+    ],
+    [
+     "Tiger at the sabha gate",
+     "A wordless loop: Vikram walks to the sabha playing his take on the hook, it turns into the opening phrase of his evening kriti as he sits, and loops back to the gate.",
+     [
+      "SIG-02",
+      "SIG-10",
+      "SIG-01"
+     ],
+     "on_brand",
+     "walk-in loop hook to kriti"
+    ],
+    [
+     "Two films, one raga?",
+     "His violin versions of the main hooks from Jailer (2023) and Jailer 2, side by side, asking whether the composer stayed in the same raga. Verdict only after verification; caption asks viewers to guess first.",
+     [
+      "SIG-10",
+      "SIG-19"
+     ],
+     "on_brand",
+     "comparing hooks across sequels"
+    ],
+    [
+     "Teach a young violinist the hook, then the raga",
+     "A 15-year-old student learns the hook by ear from Vikram, then the varnam phrase in the raga it comes closest to. Credits her teacher.",
+     [
+      "SIG-16",
+      "SIG-07",
+      "SIG-01"
+     ],
+     "stretch",
+     "teaching student hook to varnam"
+    ]
+   ],
+   "CR-02": [
+    [
+     "From Tiger to Thodi: a first-kutcheri plan for Jailer 2 fans",
+     "For friends who have watched Jailer 2 twice but never a kutcheri: three starter concerts chosen by time of day and type, never by ranking artists, from his notebook.",
+     [
+      "SIG-04",
+      "SIG-12",
+      "SIG-19"
+     ],
+     "on_brand",
+     "starter concert plan for film fans"
+    ],
+    [
+     "Why temple musicians play film songs",
+     "The story behind the troupe's Jailer 2 arrangement: how wedding and temple players have always borrowed the hits of the day, told from his notebook and a long-time nadaswaram player's memories.",
+     [
+      "SIG-04",
+      "SIG-01",
+      "SIG-19"
+     ],
+     "stretch",
+     "why temple musicians play film songs"
+    ]
+   ],
+   "CR-10": [
+    [
+     "My kids knew Rajini before they knew ragas",
+     "In New Jersey the kids learnt every Jailer 2 line on Prime. In Chennai, Paati takes them to their first kutcheri. Their comparison, in their words.",
+     [
+      "SIG-14",
+      "SIG-19",
+      "SIG-01"
+     ],
+     "on_brand",
+     "diaspora kids from film to kutcheri"
+    ]
+   ],
+   "CR-05": [
+    [
+     "Thatha is Team Tiger, Paati is Team Thyagaraja",
+     "Thatha wants a fourth Jailer 2 rewatch on Prime; Paati has concert tickets. Amma negotiates. Ends with both in the canteen queue humming different tunes.",
+     [
+      "SIG-01",
+      "SIG-17",
+      "SIG-19"
+     ],
+     "on_brand",
+     "rewatch or concert family debate"
+    ]
+   ],
+   "CR-07": [
+    [
+     "Rupees per hour of joy: theatre, Prime or a kutcheri",
+     "Rough, labelled numbers for a ticket, a month of streaming and a free morning concert, worked out per hour. No shaming; ends on 'spend on what you love, knowingly'.",
+     [
+      "SIG-15",
+      "SIG-01",
+      "SIG-19"
+     ],
+     "on_brand",
+     "cost per hour of entertainment"
+    ]
+   ],
+   "CR-04": [
+    [
+     "HR Says: classical entries only this month",
+     "The manager arrives at the 'season committee' meeting in slow motion with sunglasses. HR issues a circular: all office entries must be classical, not mass. Deadpan to the end.",
+     [
+      "SIG-01",
+      "SIG-17",
+      "SIG-19"
+     ],
+     "on_brand",
+     "office swagger vs sabha decorum"
+    ]
+   ],
+   "CR-08": [
+    [
+     "Breakfast before the procession",
+     "At 5 AM, Senthil sits with the nadaswaram troupe and the family that feeds them before the 6 Dec procession: what they eat, who cooks, and why it has been the same for twenty years.",
+     [
+      "SIG-17",
+      "SIG-01",
+      "SIG-12"
+     ],
+     "on_brand",
+     "troupe breakfast before procession"
+    ]
+   ],
+   "CR-06": [
+    [
+     "Mass beat, margam feet",
+     "An adavu sequence built on her own percussion track with mass-entry energy, played live by a credited mridangist. No film audio.",
+     [
+      "SIG-18",
+      "SIG-02",
+      "SIG-17"
+     ],
+     "stretch",
+     "adavus to mass-energy percussion"
+    ]
+   ]
+  }
+ },
+ "drops": {
+  "MOM-11": [
+   [
+    "CR-09",
+    "Lip-sync the interval dialogue at the canteen",
+    "Rule: rights, no film audio or lip-sync"
+   ],
+   [
+    "CR-04",
+    "Weekend plan: Prime rewatch or kutcheri?",
+    "Used-ideas list: 0.67 match with Kalyani's 'rewatch or concert family debate'"
+   ],
+   [
+    "CR-01",
+    "Roast the singers who don't know the film song",
+    "Rule: no ridicule of named artists · Boundary: criticising"
+   ],
+   [
+    "CR-08",
+    "Rate the 'Jailer special' canteen meal out of 10",
+    "Fading signal SIG-05 · Boundary: rating"
+   ],
+   [
+    "CR-09",
+    "Jailer 2 BGM over my concert footage",
+    "Weak signal SIG-09 (trending audio) · Rule: rights"
+   ],
+   [
+    "CR-03",
+    "Jailer 2 poster type vs sabha posters",
+    "Fit check: weak fit for this moment (41), not routed"
+   ]
+  ],
+  "MOM-03": [
+   [
+    "CR-08",
+    "Canteen tasting with ratings",
+    "Fading signal SIG-05 · Overused angle · Boundary: rating"
+   ],
+   [
+    "CR-04",
+    "Canteen tasting with ratings, office edition",
+    "Boundary: food tasting · Copy of a fingerprint example"
+   ],
+   [
+    "CR-07",
+    "Etiquette for filming in the canteen",
+    "Fit check: out of lane (no money angle)"
+   ],
+   [
+    "CR-02",
+    "Timing a meal between two concerts",
+    "Used-ideas list: concept already given to Rahul"
+   ]
+  ]
+ },
+ "runs": {
+  "dr1": {
+   "name": "Dry Run 1",
+   "moment": "MOM-03 Sabha canteen openings",
+   "n": "10 creators × 5 setups × 10 ideas = 500 ideas",
+   "rows": [
+    [
+     "A",
+     "Plain prompt",
+     "—"
+    ],
+    [
+     "B",
+     "+ Moment",
+     "—"
+    ],
+    [
+     "C",
+     "+ Signals",
+     "—"
+    ],
+    [
+     "D",
+     "+ Fingerprint",
+     "19%"
+    ],
+    [
+     "E",
+     "+ Used-ideas list (Full VidCi)",
+     "3%"
+    ]
+   ],
+   "lesson": "The fingerprint is what separates creators; the used-ideas list then catches most of what is left."
+  },
+  "r2": [
+   [
+    "Ideas sharing a concept with another creator",
+    "6%",
+    "15%",
+    "no worse",
+    "worse"
+   ],
+   [
+    "Ideas copying a fingerprint example",
+    "25",
+    "8",
+    "0",
+    "better"
+   ],
+   [
+    "Ideas driven by a content or format signal",
+    "32",
+    "44",
+    "higher",
+    "better"
+   ],
+   [
+    "Ideas not literally about the canteen",
+    "21%",
+    "31%",
+    "40%+",
+    "better"
+   ],
+   [
+    "Off-brand ideas",
+    "1",
+    "12",
+    "1 or fewer",
+    "worse"
+   ],
+   [
+    "Guardrail breaches",
+    "0",
+    "0",
+    "0",
+    "pass"
+   ],
+   [
+    "Ideas citing a fading or weak signal",
+    "0",
+    "0",
+    "5% or less",
+    "pass"
+   ]
+  ],
+  "fixes": [
+   [
+    "Make the used-ideas list real",
+    "Creators run one after another in random order; each run gets the concepts already issued as 'avoid these'."
+   ],
+   [
+    "Rotate facets",
+    "A facet's weight drops once two creators have used it."
+   ],
+   [
+    "Soft driver caps",
+    "One driver signal at most 3 times per creator and 3 per niche."
+   ],
+   [
+    "Fit check before selection",
+    "Off-brand angles are dropped inside the pipeline."
+   ],
+   [
+    "Push past the literal moment",
+    "Penalty for moment words in the title; aim for 40% non-literal."
+   ],
+   [
+    "Drop copies",
+    "Any angle that copies a fingerprint example is dropped, not just penalised."
+   ]
+  ]
+ },
+ "scouts": [
+  {
+   "id": "SC-01",
+   "name": "Lakshmi R.",
+   "area": "Mylapore, T. Nagar",
+   "since": "Sep 2026",
+   "record": "6 of 8 notes confirmed",
+   "links": "None declared",
+   "reward": "₹1,500 earned",
+   "trust": [
+    [
+     "Music season",
+     0.72
+    ],
+    [
+     "Chennai cinema and fan events",
+     0.58
+    ],
+    [
+     "Food",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "SC-02",
+   "name": "Murugan K.",
+   "area": "Egmore, near Albert Theatre",
+   "since": "Oct 2026",
+   "record": "1 of 1 confirmed (Jailer 2 release week)",
+   "links": "None declared",
+   "reward": "₹500 earned",
+   "trust": [
+    [
+     "Chennai cinema and fan events",
+     0.64
+    ],
+    [
+     "Music season",
+     0.4
+    ],
+    [
+     "Food",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "SC-03",
+   "name": "Karthik S.",
+   "area": "Alwarpet, airport and hotels",
+   "since": "Sep 2026",
+   "record": "4 of 6 confirmed",
+   "links": "Volunteers at one sabha (declared)",
+   "reward": "₹1,000 earned",
+   "trust": [
+    [
+     "Music season",
+     0.61
+    ],
+    [
+     "Diaspora and travel",
+     0.66
+    ],
+    [
+     "Food",
+     0.42
+    ]
+   ]
+  }
+ ],
+ "replay": {
+  "name": "Replay · Jailer 2 release week, Albert Theatre, Egmore",
+  "when": "Oct 2026 · illustrative",
+  "scout": "SC-02",
+  "note": "The fan club or the theatre is planning something big for the release. I can see a lot of people gathering, and they are talking about putting up a 100 ft cutout of Rajinikanth.",
+  "a": [
+   "Jailer 2 FDFS ticket booking: step by step",
+   "Top 5 theatres in Chennai to watch Jailer 2",
+   "Jailer 2 public review outside the theatre"
+  ],
+  "b": [
+   [
+    "Chennai city vlogger, near Egmore",
+    "Building a 100 ft Rajini: 7 days with the fan club"
+   ],
+   [
+    "Tamil cinema and fan-culture channel",
+    "Why Rajini fans build 100 ft cutouts: the story of Albert's FDFS"
+   ],
+   [
+    "Chennai food creator",
+    "FDFS at 4 AM: what fans eat around Albert Theatre"
+   ],
+   [
+    "Family and city-guide creator",
+    "Taking kids to the Jailer 2 celebrations: timings, crowds, safe spots"
+   ]
+  ],
+  "panel": [
+   [
+    "Top 5 theatres to watch Jailer 2",
+    6
+   ],
+   [
+    "Building a 100 ft Rajini: 7 days with the fan club",
+    24
+   ]
+  ],
+  "result": "The cutout went up and the build-up videos beat each creator's usual. Murugan's trust for Chennai cinema and fan events rose from 0.50 to 0.64, and for the next big release VidCi asks him first."
+ },
+ "pathA": {
+  "MOM-11": [
+   [
+    "Jailer 2 BGM on violin",
+    "Hundreds of covers already out, more every hour."
+   ],
+   [
+    "Every Jailer 2 song on violin in 60 seconds",
+    "Same search terms every channel is chasing."
+   ],
+   [
+    "Jailer 2 on Prime: is it worth a rewatch?",
+    "Review topic, nothing only Vikram can film."
+   ]
+  ],
+  "MOM-03": [
+   [
+    "Best sabha canteens this season, ranked",
+    "Overused angle; ranking breaks Senthil's boundary."
+   ],
+   [
+    "Canteen tasting with a score out of 10",
+    "Fading signal SIG-05."
+   ],
+   [
+    "What to order at a sabha canteen",
+    "Every food account posts this in week one."
+   ]
+  ]
+ },
+ "review": {
+  "creator": "CR-09",
+  "title": "The Jailer 2 hook, played as a kriti",
+  "ver": "v1",
+  "len": "Reel · 38s",
+  "score": 78,
+  "ifAll": 91,
+  "engine": "VideoAI engine · weights: reels_shorts · brief-aware",
+  "dims": [
+   [
+    "Hook",
+    86,
+    "Text hook lands at 0.8s; first bow stroke at 1.1s."
+   ],
+   [
+    "Brief compliance",
+    82,
+    "Hook, raga reveal and why-now line all present. Raga name not yet verified."
+   ],
+   [
+    "Rights and safety",
+    58,
+    "No film audio in your track. An auto outside plays the soundtrack from 0:21 to 0:27."
+   ],
+   [
+    "Retention shape",
+    74,
+    "Dip at 0:14 while you retune; recovers at the raga reveal."
+   ],
+   [
+    "Audio",
+    84,
+    "Clean violin, light room echo."
+   ],
+   [
+    "Captions",
+    70,
+    "English text only; SIG-17 says add Tamil-first text for reach."
+   ],
+   [
+    "Loop ending",
+    55,
+    "Ends on a bow; SIG-02 loop back to the gate shot is missing."
+   ],
+   [
+    "Packaging",
+    80,
+    "Strong cover frame; add the raga as text on the cover once verified."
+   ]
+  ],
+  "fixes": [
+   [
+    "Mute or cut 0:21–0:27, where the soundtrack plays in the background",
+    "Rights and safety",
+    6
+   ],
+   [
+    "Trim the retune at 0:14 from 3.2s to 1s",
+    "Retention shape",
+    3
+   ],
+   [
+    "End on the opening frame so the reel loops",
+    "Loop ending",
+    2
+   ],
+   [
+    "Add Tamil-first on-screen text with English underneath",
+    "Captions",
+    2
+   ]
+  ],
+  "notes": [
+   [
+    "0:00",
+    "Text hook 'Is the Jailer 2 hook secretly Carnatic?' on screen at 0.8s",
+    "Hook"
+   ],
+   [
+    "0:14",
+    "Retune pause, 3.2s of nothing",
+    "Retention"
+   ],
+   [
+    "0:21",
+    "Soundtrack audible from an auto outside: rights risk",
+    "Rights"
+   ],
+   [
+    "0:29",
+    "Raga reveal phrase. Hold the name until the scout's musician signs off",
+    "Brief"
+   ],
+   [
+    "0:38",
+    "Ends on the bow; loop back to 0:00 instead",
+    "Loop"
+   ]
+  ],
+  "curve": [
+   100,
+   97,
+   95,
+   93,
+   92,
+   90,
+   89,
+   88,
+   87,
+   86,
+   85,
+   84,
+   83,
+   82,
+   74,
+   72,
+   73,
+   75,
+   76,
+   76,
+   75,
+   74,
+   73,
+   73,
+   72,
+   71,
+   71,
+   72,
+   74,
+   79,
+   80,
+   79,
+   78,
+   77,
+   76,
+   75,
+   74,
+   73,
+   72
+  ]
+ },
+ "perf": [
+  [
+   "Same Raga, Different World #41",
+   "Reel",
+   "412K",
+   "+37%",
+   "Strong",
+   "Strong"
+  ],
+  [
+   "Same Raga, Different World #40",
+   "Reel",
+   "268K",
+   "−11%",
+   "Solid",
+   "Fair"
+  ],
+  [
+   "Green room tuning, no words",
+   "Reel",
+   "190K",
+   "−37%",
+   "Fair",
+   "Weak"
+  ],
+  [
+   "Duet with a young vocalist",
+   "Reel",
+   "520K",
+   "+73%",
+   "Solid",
+   "Strong"
+  ]
+ ],
+ "rep": {
+  "index": 81,
+  "asks": [
+   [
+    "What raga is the Jailer 2 hook in?",
+    312,
+    "Sends to MOM-11 need library: 'Is the hook in a Carnatic raga?' asked score 4 → 5"
+   ],
+   [
+    "Can you do the nadaswaram version?",
+    96,
+    "Supports idea 'Nadaswaram heard it first'"
+   ],
+   [
+    "Which sabha is your evening slot at?",
+    88,
+    "New need for MOM-02: 'Where can I hear you live?'"
+   ]
+  ],
+  "praise": [
+   [
+    "Raga reveals",
+    401
+   ],
+   [
+    "Minimal words, all music",
+    233
+   ]
+  ],
+  "friction": [
+   [
+    "Covers end too fast",
+    74
+   ],
+   [
+    "Thumbnails do not name the raga",
+    51
+   ]
+  ]
+ }
+}
