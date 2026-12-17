@@ -140,3 +140,22 @@ textarea.inp { resize: vertical; min-height: 88px; font: 400 15px/1.5 var(--font
 .idea-foot { border-top: 1px solid var(--line); padding-top: 12px; }
 .idea-foot .vote { border-top: 0; padding-top: 0; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- Creator view (/c/...) ---------- */
+.cv { max-width: 680px; margin: 0 auto; padding: 24px 16px 60px; display: flex; flex-direction: column; gap: 16px; }
+.cv-head h1 { margin: 6px 0 0; font-size: 40px; line-height: 1.05; font-weight: 400; }
+.cv-head .sub { margin-top: 4px; }
+.cv-tabs { display: flex; gap: 6px; position: sticky; top: 0; z-index: 1; background: var(--bg); padding: 8px 0; border-bottom: 1px solid var(--line); overflow-x: auto; }
+.cv-tabs a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 99px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14px; white-space: nowrap; }
+.cv-tabs a.on { background: var(--ink); color: var(--panel); }
+.cv-sec { display: flex; flex-direction: column; gap: 12px; }
+.cv-sec h2 { margin: 8px 0 0; font-size: 28px; font-weight: 400; line-height: 1.1; }
+.cv .idea { padding: 18px; }
+.cv .idea p { margin: 0; }
+.cv-title { margin: 0; font-size: 26px; font-weight: 400; line-height: 1.15; }
+.cv-beats { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+.cv-fixes { margin: 0; padding-left: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.cv-score { font: 400 40px/1 var(--font-serif), Georgia, serif; font-variant-numeric: lining-nums tabular-nums; }
+.cv-foot { text-align: center; padding-top: 12px; }
+.cv-past { border-top: 1px solid var(--line); padding-top: 12px; display: flex; flex-direction: column; gap: 12px; }
+.cv-past summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
