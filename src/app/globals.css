@@ -11,8 +11,9 @@ a { color: var(--acc); }
 a:hover { color: var(--acc-hover); }
 .serif { font-family: var(--font-serif), Georgia, serif; font-weight: 400; }
 
-.app { min-height: 100vh; display: flex; flex-wrap: wrap; }
-.side { flex: 1 1 220px; padding: 28px 18px; border-right: 1px solid var(--line); display: flex; flex-direction: column; gap: 2px; }
+.app { min-height: 100vh; display: flex; }
+/* A fixed-width sidebar that stays in view while the page scrolls; the main column takes the rest, up to 1200px. */
+.side { flex: 0 0 240px; position: sticky; top: 0; height: 100vh; overflow-y: auto; padding: 28px 18px; border-right: 1px solid var(--line); display: flex; flex-direction: column; gap: 2px; }
 .brand { font: 400 36px/1 var(--font-serif), Georgia, serif; }
 .brand-sub { font-size: 12px; color: var(--mut); margin-bottom: 8px; }
 .ns { font-size: 12px; color: var(--mut); margin: 14px 10px 4px; }
@@ -22,9 +23,10 @@ a:hover { color: var(--acc-hover); }
 .nv.off { color: var(--mut); font-weight: 400; }
 .nv .soon { font-size: 11px; color: var(--mut); }
 .mode { margin-top: auto; padding-top: 16px; font-size: 12px; color: var(--mut); display: flex; flex-direction: column; gap: 6px; }
-.main { flex: 999 1 560px; max-width: 1200px; padding: 36px 40px 60px; display: flex; flex-direction: column; gap: 18px; }
+.main { flex: 1 1 0; min-width: 0; max-width: 1200px; padding: 36px 40px 60px; display: flex; flex-direction: column; gap: 18px; }
 @media (max-width: 860px) {
-  .side { border-right: 0; border-bottom: 1px solid var(--line); }
+  .app { flex-direction: column; }
+  .side { flex: none; position: static; height: auto; overflow: visible; border-right: 0; border-bottom: 1px solid var(--line); }
   .main { padding: 24px 18px 48px; }
 }
 
