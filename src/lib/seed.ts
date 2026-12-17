@@ -1,4 +1,5 @@
 import fs from "fs";
+import { geoOf } from "./geo";
 import path from "path";
 import type { Band, Creator, Moment, NoteEffect, Post, Reputation, Rule, Scout, ScoutNote, Signal } from "./types";
 
@@ -67,6 +68,7 @@ export function seedMoments(seed: MvpSeed): Moment[] {
     route: m.scout ? "owners" : "all",
     literal: LITERAL[m.id] ?? "",
     overPattern: OVERUSED[m.id] ?? "",
+    geo: geoOf({ id: m.id }),
   }));
 }
 

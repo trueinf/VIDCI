@@ -1,5 +1,6 @@
-import { atomically, getMoment, getMoments, getNote, saveMoment, saveNote } from "../db";
-import { getCandidate, saveCandidate } from "./store";
+import { atomically, getMoment, getMoments, getNote, getNotes, saveMoment, saveNote } from "../db";
+import { geoOfCandidate } from "../geo";
+import { getCandidate, getFeeds, saveCandidate } from "./store";
 import type { Candidate, Moment, MomentDraft } from "../types";
 import { asOf, windowOf } from "./detect";
 
@@ -58,7 +59,7 @@ export function createFromCandidate(id: string, edits: Edits = {}): Result<{ can
     const momentId = nextMomentId();
     const notes = c.evidence.filter((e) => e.noteId).map((e) => e.noteId!);
     const facts = c.evidence.filter((e) => e.source === "scout").map((e) => e.detail);
-    const moment = momentFromDraft(momentId, draft.value, { facts, ...(notes.length ? { scout: notes[0] } : {}) });
+    const moment = momentFromDraft(momentId, draft.value, { facts, geo: geoOfCandidate(c, getFeeds(), getNotes()), ...(notes.length ? { scout: notes[0] } : {}) });
     saveMoment(moment);
     for (const nid of notes) {
       const n = getNote(nid);

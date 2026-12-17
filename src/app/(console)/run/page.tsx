@@ -1,3 +1,4 @@
+import { geoOf, placeShort } from "@/lib/geo";
 import Link from "next/link";
 import { RunPanel, WeightsForm } from "@/components/client";
 import { getActiveRun, getCreators, getLatestDoneRun, getMoment, getMoments, getRuns, getWeights } from "@/lib/db";
@@ -28,7 +29,7 @@ export default async function MomentRun({ searchParams }: { searchParams: Promis
         <div>
           <div className="eyebrow">Make · Moment run</div>
           <h1>{m.name}</h1>
-          <p className="sub">{m.id} · {m.win} · peak {m.peak} · {routed.length} creators routed · {live ? `live with ${aiName()}` : "offline replay of the MVP's stored ideas"}</p>
+          <p className="sub">{m.id} · {placeShort(geoOf(m))} · {m.win} · peak {m.peak} · {routed.length} creators routed · {live ? `live with ${aiName()}` : "offline replay of the MVP's stored ideas"}</p>
         </div>
         {ledger && <Link className="btn ghost" href={`/ideas?run=${ledger.id}`}>Latest ideas</Link>}
       </header>

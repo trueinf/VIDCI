@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ApproveButton } from "@/components/client";
 import { getCreators, getMoments, getSignals } from "@/lib/db";
+import { geoOf, placeShort } from "@/lib/geo";
 
 export default function Moments() {
   const moments = getMoments();
@@ -22,7 +23,7 @@ export default function Moments() {
         <article key={m.id} id={m.id} className="card" style={m.status !== "approved" ? { borderColor: "var(--gold)", borderStyle: "dashed" } : undefined}>
           <div className="row" style={{ justifyContent: "space-between", alignItems: "flex-start" }}>
             <div>
-              <div className="ct">{m.id} · {m.win} · peak {m.peak} · {m.phase} · saturation {m.sat}</div>
+              <div className="ct">{m.id} · {placeShort(geoOf(m))} · {m.win} · peak {m.peak} · {m.phase} · saturation {m.sat}</div>
               <h2 className="serif" style={{ margin: "2px 0 0", fontSize: 30, lineHeight: 1.1 }}>{m.name}</h2>
               <p className="sub" style={{ margin: "4px 0 0" }}>{m.aud}</p>
             </div>

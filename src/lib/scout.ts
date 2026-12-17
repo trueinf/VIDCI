@@ -5,6 +5,7 @@ import {
 } from "./db";
 import { words } from "./engine/checks";
 import { ask, aiConfigured, aiName } from "./engine/providers";
+import { geoFromPlace, placeOfNote } from "./geo";
 import { momentFromDraft, nextMomentId } from "./radar/actions";
 import { draftFromNote } from "./radar/detect";
 import { LADDER, type NoteEffect, type Scout, type ScoutNote, type Signal } from "./types";
@@ -113,7 +114,7 @@ function apply(effect: NoteEffect, note: ScoutNote, weight: number): string {
         lift: Math.round((1 + weight) * 100) / 100, status: weight >= 0.5 ? "Active" : "Emerging", noteId: note.id, momentId: id, weight,
       };
       saveSignal(sig);
-      saveMoment(momentFromDraft(id, effect.draft, { scout: note.id, facts: [note.claim || note.note.slice(0, 200)], linked: [...effect.draft.linked, sig.id] }));
+      saveMoment(momentFromDraft(id, effect.draft, { scout: note.id, geo: geoFromPlace(placeOfNote(note)), facts: [note.claim || note.note.slice(0, 200)], linked: [...effect.draft.linked, sig.id] }));
       effect.createdId = id;
       break;
     }

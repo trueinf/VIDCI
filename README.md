@@ -84,6 +84,17 @@ are signed off by hand. The script is "ready to shoot" only when every check pas
   adds a need the creator owns, so the next run gives them the need bonus. Praise and friction can be added to the
   creator's brief. Vikram's comments and November posts are seeded from the MVP as sample data.
 
+## Calendar (moments by date and place)
+
+The **Calendar** page lays every moment on the days it runs and in the place it happens. "Season at a glance" draws
+each window as a bar and its peak as a dot, grouped by place; below it, each month shows the peaks on their day, the
+calendar feed's events beside them, and how many moments are running. Pick a place to see only its moments.
+
+Every moment has a place (`geo`: city or town, state, country, and optionally a neighbourhood). The seed's moments are
+in Chennai, except the Thyagaraja Aradhana at Thiruvaiyaru. A moment the Radar finds takes the place of the scout note or
+calendar event behind it; a moment a scout raises takes the scout's place. `src/lib/geo.ts` lists the towns it knows by
+name; add one there to follow a new place.
+
 ## Creator view (private links)
 
 Each creator gets a phone-friendly page of their own at `/c/<token>`, without the console. Copy their link from the

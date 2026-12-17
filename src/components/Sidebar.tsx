@@ -10,6 +10,7 @@ const SECTIONS: Array<[string, Item[]]> = [
     { href: "/", label: "Today" },
     { href: "/radar", label: "Radar" },
     { href: "/moments", label: "Moments" },
+    { href: "/calendar", label: "Calendar" },
     { href: "/scout", label: "Scout" },
     { href: "/signals", label: "Signals" },
   ]],

@@ -46,6 +46,9 @@ export type Need = {
   owner: string; // creator id
 };
 
+/** Where a moment happens: a city or town (or a whole state), its state and country, and optionally a neighbourhood. */
+export type Geo = { city?: string; region: string; country: string; area?: string };
+
 export type Moment = {
   id: string;
   name: string;
@@ -65,6 +68,7 @@ export type Moment = {
   literal: string; // regex source for words that show the literal setting
   overPattern: string; // regex source for overused angles, "" for none
   facts?: string[]; // ground facts confirmed through approved scout notes
+  geo?: Geo; // where it happens; read it with geoOf(), which fills in moments made before places existed
 };
 
 /* ---------- Scout layer ---------- */
