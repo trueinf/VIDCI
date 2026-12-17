@@ -100,7 +100,7 @@ const TYPES = ["Field note", "New moment", "Overused angle", "New rule", "Moment
 /** Stand-in for the scout's WhatsApp voice note: typed text, tagged on arrival. */
 export function SendNoteForm({ scouts }: { scouts: Array<{ id: string; name: string }> }) {
   const router = useRouter();
-  const [f, setF] = useState({ scoutId: scouts[0]?.id ?? "", type: "Field note", text: "", claim: "", place: "" });
+  const [f, setF] = useState({ scoutId: scouts[0]?.id ?? "", type: "Field note", text: "", claim: "", place: "", voice: "", linked: false });
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const set = (k: keyof typeof f) => (e: { target: { value: string } }) => setF({ ...f, [k]: e.target.value });
@@ -114,7 +114,7 @@ export function SendNoteForm({ scouts }: { scouts: Array<{ id: string; name: str
           const res = await fetch("/api/notes", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(f) });
           const data = await res.json();
           if (!res.ok) throw new Error(data.error || "Could not send the note.");
-          setF({ ...f, text: "", claim: "", place: "" });
+          setF({ ...f, text: "", claim: "", place: "", voice: "", linked: false });
           router.push(`/scout?note=${data.id}`);
           router.refresh();
         } catch (err) { setError((err as Error).message); }
@@ -131,17 +131,61 @@ export function SendNoteForm({ scouts }: { scouts: Array<{ id: string; name: str
         </label>
       </div>
       <label className="fld">What did you see or hear?
-        <textarea className="inp" rows={4} value={f.text} onChange={set("text")} placeholder="Where, when, who. One or two sentences is enough." />
+        <textarea className="inp" rows={4} value={f.text} onChange={(e) => setF({ ...f, text: e.target.value })} placeholder="Speak or type it, in any language. Where, when, who: one or two sentences is enough." />
       </label>
+      <VoiceNote onText={(t, lang) => setF((x) => ({ ...x, text: x.text ? `${x.text} ${t}` : t, voice: `Voice note · ${lang} · transcribed` }))} />
       <label className="fld">Where (optional)
         <input className="inp" value={f.place} onChange={set("place")} placeholder="for example: Narada Gana Sabha, Alwarpet" />
       </label>
       <label className="fld">The claim to check (optional)
         <input className="inp" value={f.claim} onChange={set("claim")} placeholder="What will happen, or what is true" />
       </label>
-      <button className="btn" type="submit" disabled={busy}>{busy ? "Tagging…" : "Send note"}</button>
-      <p className="foot" style={{ margin: 0 }}>Voice notes and WhatsApp are simulated in the prototype: type the note instead.</p>
+      <label className="row" style={{ gap: 8, fontSize: 14 }}>
+        <input type="checkbox" checked={f.linked} onChange={(e) => setF({ ...f, linked: e.target.checked })} /> I am linked to this venue or event
+      </label>
+      <button className="btn" type="submit" disabled={busy}>{busy ? "Tagging…" : "Send to VidCi"}</button>
+      <p className="foot" style={{ margin: 0 }}>WhatsApp is simulated in the prototype; the voice note is transcribed in this browser.</p>
       {error && <p className="note bad">{error}</p>}
     </form>
+  );
+}
+
+const VOICE_LANGS: Array<[string, string]> = [["ta-IN", "Tamil"], ["en-IN", "English"], ["hi-IN", "Hindi"], ["te-IN", "Telugu"]];
+type Recognizer = { lang: string; interimResults: boolean; continuous: boolean; start(): void; stop(): void; onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }> & { isFinal: boolean }> }) => void) | null; onend: (() => void) | null; onerror: ((e: { error: string }) => void) | null };
+
+/** "Record voice note": the browser's own speech recognition writes what the scout says into the note. */
+function VoiceNote({ onText }: { onText: (text: string, lang: string) => void }) {
+  const [lang, setLang] = useState("ta-IN");
+  const [rec, setRec] = useState<Recognizer | null>(null);
+  const [msg, setMsg] = useState("");
+  const start = () => {
+    const w = window as unknown as { SpeechRecognition?: new () => Recognizer; webkitSpeechRecognition?: new () => Recognizer };
+    const Ctor = w.SpeechRecognition ?? w.webkitSpeechRecognition;
+    if (!Ctor) { setMsg("This browser can't transcribe speech. Type the note, or use Chrome or Edge."); return; }
+    const r = new Ctor();
+    r.lang = lang; r.interimResults = false; r.continuous = true;
+    const name = VOICE_LANGS.find(([k]) => k === lang)?.[1] ?? lang;
+    r.onresult = (e) => {
+      const last = e.results[e.results.length - 1];
+      if (last.isFinal) onText(last[0].transcript.trim(), name);
+    };
+    r.onerror = (e) => setMsg(e.error === "not-allowed" ? "The microphone is blocked for this site." : `Voice note stopped: ${e.error}.`);
+    r.onend = () => setRec(null);
+    setMsg("");
+    r.start();
+    setRec(r);
+  };
+  return (
+    <div className="row" style={{ gap: 8 }}>
+      <button type="button" className={`vb${rec ? " on" : ""}`} onClick={() => (rec ? rec.stop() : start())} aria-pressed={!!rec}>
+        {rec ? "■ Stop recording" : "● Record voice note"}
+      </button>
+      <label className="sr-only" htmlFor="voice-lang">Language</label>
+      <select id="voice-lang" value={lang} onChange={(e) => setLang(e.target.value)} disabled={!!rec} className="inp" style={{ width: "auto", minHeight: 40 }}>
+        {VOICE_LANGS.map(([k, n]) => <option key={k} value={k}>{n}</option>)}
+      </select>
+      {rec && <span className="foot" role="status">Listening… speak, then press stop.</span>}
+      {msg && <span className="foot" role="alert">{msg}</span>}
+    </div>
   );
 }

@@ -12,7 +12,20 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000.
+Open http://localhost:3000. It has three parts:
+
+- **`/`**: the landing page. What VidCi is, how it works, the Scout, the viewer side and the pilot's own numbers.
+- **`/today`** and the rest of the sidebar: the studio, where an operator runs the season.
+- **`/watch`**: the viewer app, what a person in a place sees and asks (see below).
+
+The sidebar's foot has a **Night theme** switch; the choice is kept in the browser.
+
+## Today (the daily briefing)
+
+**Today** opens with one line for each thing that needs a person: the newest scout note to check, which moment to post
+for next (two or three days before its peak, from SIG-12), the angle to avoid because its signal is fading, and the cut
+with fixes still open. Below it: the season's numbers, the moments in the next three weeks, and one creator's pipeline
+(ideas, scripted, in review, ready, published, measured). Pick a creator to see theirs.
 
 ### Live runs with Claude or OpenAI (optional)
 
@@ -90,6 +103,10 @@ The **Calendar** page lays every moment on the days it runs and in the place it 
 each window as a bar and its peak as a dot, grouped by place; below it, each month shows the peaks on their day, the
 calendar feed's events beside them, and how many moments are running. Pick a place to see only its moments.
 
+The calendar also shows each creator's planned posts: a post on the day it went out, a script on its post-by day, and
+an idea the creator said yes to two days before its moment's peak. Pick a creator to see only theirs. Pick a day to see,
+beside the months, every moment running that day (peak today, best day to post, or peak in N days) and the posts planned.
+
 Every moment has a place (`geo`: city or town, state, country, and optionally a neighbourhood). The seed's moments are
 in Chennai, except the Thyagaraja Aradhana at Thiruvaiyaru. A moment the Radar finds takes the place of the scout note or
 calendar event behind it; a moment a scout raises takes the scout's place. `src/lib/geo.ts` lists the towns it knows by
@@ -136,11 +153,24 @@ Radar reads three feeds and proposes moments before they peak. A person decides 
 
 Detection uses today's date; `VIDCI_TODAY=2026-12-16` pins it to the date the sample feeds are built around.
 
+## Viewer app (`/watch`)
+
+What a viewer in one place sees: answers to what people there are asking, each one a planned or posted video from the
+local creator best placed to make it, then what is coming up from creators nearby, what is on, and who the creators are.
+No video plays in the prototype.
+
+A viewer can ask a question. If a video already answers it, they get that video. If not, the question goes to the
+creators: it raises a matching need in a current moment, or adds a new need to the moment it fits best, owned by the
+creator whose lane fits it (the AI decides with a key; shared words decide offline). That creator's next run for the
+moment answers it. The questions waiting are listed under "Asked here, coming next".
+
 ## The scout loop (Scout page)
 
 Search data says what everyone is already asking; a scout says what is about to happen.
 
-1. **A note arrives.** Scouts send field notes (typed in the prototype; voice and WhatsApp are simulated).
+1. **A note arrives.** Scouts send field notes: typed, or spoken with **Record voice note**, which the browser
+   transcribes (Tamil, English, Hindi or Telugu; Chrome and Edge). WhatsApp is simulated. A scout who is linked to the
+   venue or event ticks a box; the note is tagged so the reviewer checks it is not promotion.
    Each note is tagged with a place, a moment and a trust topic: by Claude when a key is set, by keywords otherwise.
 2. **Check the claim.** A reviewer moves it up the verification ladder as evidence comes in:
    unconfirmed (0.3) → likely (0.7) → verified (1.0). Signal weight = the scout's trust on that topic × the ladder factor.
@@ -167,7 +197,9 @@ Search data says what everyone is already asking; a scout says what is about to 
 - `src/lib/engine/script.ts` and `compare.ts`: script writing and checks; setup comparisons.
 - `src/lib/ship/`: `review.ts` (cuts, fixes, posting), `performance.ts` (results and what they teach), `reputation.ts` (comments, asks, brief notes).
 - `data/funnel-seed.json`: the funnel report's 500 Dry Run 1 ideas with their concept tags.
-- `src/app/(console)/`: the operator console's pages (Today, Radar, Moments, Scout, Signals, Creators, Moment run, Ideas, Scripts, Review, Performance, Reputation, Dry runs) and API routes.
+- `src/app/(console)/`: the operator console's pages (Today, Radar, Moments, Calendar, Scout, Signals, Creators, Moment run, Ideas, Scripts, Review, Performance, Reputation, Dry runs) and API routes.
+- `src/app/page.tsx`: the landing page. `src/app/watch/`, `src/lib/viewer.ts` and `src/components/viewer.tsx`: the viewer app and its questions.
+- `src/lib/geo.ts`: places, and the place of every moment.
 
 ## Not built yet
 

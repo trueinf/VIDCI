@@ -1,9 +1,11 @@
 import Link from "next/link";
-import { getMoments } from "@/lib/db";
+import { ideasFor } from "@/lib/creator";
+import { getCreators, getLatestScripts, getMoments, getPosts } from "@/lib/db";
 import { geoFromPlace, geoOf, placeKey, placeLine, placeName, placeShort } from "@/lib/geo";
 import { addDays, asOf, daysBetween, short, windowOf } from "@/lib/radar/detect";
 import { getFeeds } from "@/lib/radar/store";
 import type { Geo, Moment } from "@/lib/types";
+import { bestDays, plannedDate } from "@/lib/viewer";
 
 /** One colour per place, in order of how many moments it has. */
 const PALETTE = ["var(--acc)", "var(--gold)", "var(--ok)", "#3D5A80", "var(--warn)", "#6B4E8A"];
@@ -12,15 +14,19 @@ const WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 
 type Item = { m: Moment; start: string; end: string; peak: string; geo: Geo; key: string };
 type Place = { key: string; geo: Geo; count: number; color: string };
+/** A post on the calendar: posted, scripted (with its post-by date) or an idea the creator said yes to. */
+type Plan = { date: string; title: string; creatorId: string; creator: string; stage: "Posted" | "Scripted" | "Said yes"; momentId: string };
 
 const monthStart = (d: string) => `${d.slice(0, 7)}-01`;
 const nextMonth = (d: string) => addDays(`${d.slice(0, 7)}-28`, 4).slice(0, 7) + "-01";
 const weekday = (d: string) => (new Date(`${d}T00:00:00Z`).getUTCDay() + 6) % 7; // Monday = 0
 const hrefOf = (m: Moment) => (m.status === "approved" ? `/run?moment=${m.id}` : `/moments#${m.id}`);
 
-export default async function Calendar({ searchParams }: { searchParams: Promise<{ place?: string }> }) {
-  const { place: wanted } = await searchParams;
+export default async function Calendar({ searchParams }: { searchParams: Promise<{ place?: string; creator?: string; day?: string }> }) {
+  const { place: wanted, creator: wantedCreator, day: wantedDay } = await searchParams;
   const today = asOf();
+  const creators = getCreators();
+  const who = creators.find((c) => c.id === wantedCreator);
 
   // Every moment with readable dates, on real calendar days.
   const all: Item[] = getMoments().flatMap((m) => {
@@ -44,6 +50,40 @@ export default async function Calendar({ searchParams }: { searchParams: Promise
 
   const current = places.find((p) => p.key === wanted);
   const items = (current ? all.filter((it) => it.key === current.key) : all).sort((a, b) => a.start.localeCompare(b.start) || a.peak.localeCompare(b.peak));
+  const inView = new Set(items.map((it) => it.m.id));
+  /** Links keep the other filters: place, creator and the open day. */
+  const qs = (over: { place?: string | null; creator?: string | null; day?: string | null }) => {
+    const v = { place: current?.key ?? null, creator: who?.id ?? null, day: wantedDay ?? null, ...over };
+    const q = Object.entries(v).filter(([, x]) => x).map(([k, x]) => `${k}=${encodeURIComponent(x as string)}`).join("&");
+    return `/calendar${q ? `?${q}` : ""}`;
+  };
+
+  // What each creator has planned: posts, scripts with their post-by day, and ideas they said yes to.
+  const plans: Plan[] = [];
+  const momentOf = new Map(all.map((it) => [it.m.id, it.m]));
+  const nameOf = (id: string) => creators.find((c) => c.id === id)?.name ?? id;
+  const posted = new Set<number>();
+  for (const p of getPosts()) {
+    if (p.source !== "vidci" || !p.momentId) continue;
+    if (p.ideaId) posted.add(p.ideaId);
+    plans.push({ date: p.postedAt.slice(0, 10), title: p.title, creatorId: p.creatorId, creator: nameOf(p.creatorId), stage: "Posted", momentId: p.momentId });
+  }
+  const scripted = new Set<number>();
+  for (const sc of getLatestScripts()) {
+    scripted.add(sc.ideaId);
+    const m = momentOf.get(sc.momentId);
+    if (!m || posted.has(sc.ideaId)) continue;
+    plans.push({ date: plannedDate(m, sc, today), title: sc.title, creatorId: sc.creatorId, creator: nameOf(sc.creatorId), stage: "Scripted", momentId: sc.momentId });
+  }
+  for (const c of creators) {
+    for (const mi of ideasFor(c.id)) {
+      for (const i of mi.ideas) {
+        if (i.vote !== "yes" || scripted.has(i.id) || posted.has(i.id)) continue;
+        plans.push({ date: plannedDate(mi.moment, null, today), title: i.title, creatorId: c.id, creator: c.name, stage: "Said yes", momentId: mi.moment.id });
+      }
+    }
+  }
+  const shownPlans = plans.filter((p) => inView.has(p.momentId) && (!who || p.creatorId === who.id));
 
   // Events from the calendar feed (the Radar's input), in the same places.
   const events = getFeeds().calendar
@@ -70,6 +110,18 @@ export default async function Calendar({ searchParams }: { searchParams: Promise
   for (let d = first; d < after; d = nextMonth(d)) months.push(d);
 
   const live = items.filter((it) => it.start <= today && today <= it.end);
+  const day = wantedDay && /^\d{4}-\d{2}-\d{2}$/.test(wantedDay) ? wantedDay : today;
+  const dayRunning = items.filter((it) => it.start <= day && day <= it.end);
+  const dayPlans = shownPlans.filter((p) => p.date === day);
+  const dayEvents = events.filter((e) => e.start <= day && day <= e.end);
+  /** What a running moment means for posting on a given day. */
+  const dayNote = (it: Item) => {
+    const [b1, b2] = bestDays(it.m, today);
+    if (it.peak === day) return "Peak today";
+    if (day >= b1 && day <= b2) return "Best day to post";
+    const n = daysBetween(day, it.peak);
+    return n > 0 ? `Peak in ${n} day${n === 1 ? "" : "s"}` : `Peaked ${-n} day${n === -1 ? "" : "s"} ago`;
+  };
   const soon = items.filter((it) => it.peak >= today && daysBetween(today, it.peak) <= 30);
   const showToday = today >= first && today < after;
 
@@ -78,12 +130,18 @@ export default async function Calendar({ searchParams }: { searchParams: Promise
       <Head />
 
       <nav className="cal-places" aria-label="Places">
-        <Link href="/calendar" className={`vb${current ? "" : " on"}`}>All places · {all.length}</Link>
+        <Link href={qs({ place: null })} className={`vb${current ? "" : " on"}`}>All places · {all.length}</Link>
         {places.map((p) => (
-          <Link key={p.key} href={`/calendar?place=${p.key}`} className={`vb${current?.key === p.key ? " on" : ""}`}>
+          <Link key={p.key} href={qs({ place: p.key })} className={`vb${current?.key === p.key ? " on" : ""}`}>
             <span className="cal-dot" style={{ background: p.color }} aria-hidden />
             {placeName(p.geo)} · {p.count}
           </Link>
+        ))}
+      </nav>
+      <nav className="cal-places" aria-label="Creators">
+        <Link href={qs({ creator: null })} className={`pill${who ? "" : " acc"}`} style={{ textDecoration: "none" }}>All creators</Link>
+        {creators.map((c) => (
+          <Link key={c.id} href={qs({ creator: c.id })} className={`pill${who?.id === c.id ? " acc" : ""}`} style={{ textDecoration: "none" }}>{c.name} only</Link>
         ))}
       </nav>
 
@@ -92,6 +150,7 @@ export default async function Calendar({ searchParams }: { searchParams: Promise
         <div className="stat"><div className="l">Moments</div><div className="v">{items.length}</div><div className="n">{items.filter((it) => it.m.status !== "approved").length} waiting for approval</div></div>
         <div className="stat"><div className="l">Running today</div><div className="v">{live.length}</div><div className="n">{short(today)}</div></div>
         <div className="stat"><div className="l">Peaks in the next 30 days</div><div className="v">{soon.length}</div><div className="n">{soon.slice(0, 3).map((it) => short(it.peak)).join(", ") || "None"}</div></div>
+        <div className="stat"><div className="l">Posts planned</div><div className="v">{shownPlans.filter((p) => p.stage !== "Posted" && p.date >= today).length}</div><div className="n">{who ? who.name : "all creators"}, from today on</div></div>
       </section>
 
       {/* Season at a glance: each moment's window as a bar, its peak as a dot, grouped by place. */}
@@ -138,7 +197,9 @@ export default async function Calendar({ searchParams }: { searchParams: Promise
         </div>
       </section>
 
-      {/* Month by month: peaks on their day, with the calendar feed's events and how many moments are running. */}
+      {/* Month by month beside the open day: peaks, planned posts and the calendar feed's events. */}
+      <div className="cal-split">
+      <div className="cal-months">
       {months.map((m0) => {
         const days: Array<string | null> = Array(weekday(m0)).fill(null);
         for (let d = m0; d < nextMonth(m0); d = addDays(d, 1)) days.push(d);
@@ -152,11 +213,12 @@ export default async function Calendar({ searchParams }: { searchParams: Promise
                 const peaks = items.filter((it) => it.peak === d);
                 const running = items.filter((it) => it.start <= d && d <= it.end);
                 const evs = events.filter((e) => e.start === d || (e.start < d && d <= e.end && d === m0));
-                const quiet = peaks.length === 0 && evs.length === 0;
+                const ps = shownPlans.filter((p) => p.date === d);
+                const quiet = peaks.length === 0 && evs.length === 0 && ps.length === 0;
                 return (
-                  <div key={d} className={`cal-day${d === today ? " today" : ""}${quiet ? " quiet" : ""}`}>
+                  <div key={d} className={`cal-day${d === today ? " today" : ""}${d === day ? " open" : ""}${quiet ? " quiet" : ""}`}>
                     <div className="cal-num">
-                      <span><span className="cal-wdn">{WEEKDAYS[weekday(d)]} </span>{Number(d.slice(8, 10))}</span>
+                      <Link href={`${qs({ day: d })}#day`} className="cal-dlink" aria-label={`Open ${short(d)}`}><span className="cal-wdn">{WEEKDAYS[weekday(d)]} </span>{Number(d.slice(8, 10))}</Link>
                       {running.length > 0 && (
                         <span className="cal-run" title={running.map((it) => it.m.name).join("\n")}>{running.length} running</span>
                       )}
@@ -167,6 +229,12 @@ export default async function Calendar({ searchParams }: { searchParams: Promise
                         {it.m.name}
                       </Link>
                     ))}
+                    {ps.slice(0, 3).map((p) => (
+                      <div key={`${p.creatorId}-${p.title}`} className={`cal-plan s-${p.stage === "Posted" ? "posted" : p.stage === "Scripted" ? "scripted" : "yes"}`} title={`${p.creator} · ${p.stage}`}>
+                        <span className="cal-av" aria-hidden>{p.creator[0]}</span>{p.title}
+                      </div>
+                    ))}
+                    {ps.length > 3 && <Link href={`${qs({ day: d })}#day`} className="cal-ev">+{ps.length - 3} more</Link>}
                     {evs.map((e) => (
                       <div key={e.id} className="cal-ev" title={`${e.category || "Event"} · ${e.place || ""}`}>◇ {e.title}</div>
                     ))}
@@ -177,9 +245,39 @@ export default async function Calendar({ searchParams }: { searchParams: Promise
           </section>
         );
       })}
+      </div>
+
+      <aside id="day" className="card cal-dayp" aria-label={`The day: ${short(day)}`}>
+        <div>
+          <div className="ct">{WEEKDAYS[weekday(day)]}{day === today ? " · today" : ""}</div>
+          <h2 className="serif" style={{ margin: 0, fontSize: 30 }}>{short(day)}</h2>
+        </div>
+        <div className="ct">Moments running · {dayRunning.length}</div>
+        {dayRunning.length === 0 ? <p className="sub" style={{ margin: 0 }}>None.</p> : dayRunning.map((it) => (
+          <Link key={it.m.id} href={hrefOf(it.m)} className="cal-dp-row">
+            <span><b>{it.m.name}</b><span className="foot">{it.m.win}{it.m.status !== "approved" ? " · waiting for approval" : ""}</span></span>
+            <span className={`pill ${dayNote(it) === "Best day to post" ? "ok" : dayNote(it) === "Peak today" ? "acc" : ""}`}>{dayNote(it)}</span>
+          </Link>
+        ))}
+        <div className="ct">Posts planned · {dayPlans.length}</div>
+        {dayPlans.length === 0 ? <p className="sub" style={{ margin: 0 }}>{who ? `Nothing from ${who.name} on this day.` : "Nothing on this day."}</p> : dayPlans.map((p) => (
+          <div key={`${p.creatorId}-${p.title}`} className="cal-dp-row">
+            <span><b>{p.title}</b><span className="foot">{p.creator}</span></span>
+            <span className={`pill ${p.stage === "Posted" ? "ok" : p.stage === "Scripted" ? "acc" : "gold"}`}>{p.stage}</span>
+          </div>
+        ))}
+        {dayEvents.length > 0 && (
+          <>
+            <div className="ct">In the calendar feed</div>
+            {dayEvents.map((e) => <div key={e.id} className="cal-ev">◇ {e.title}{e.place ? ` · ${e.place}` : ""}</div>)}
+          </>
+        )}
+      </aside>
+      </div>
 
       <p className="foot">
-        ● The peak of a moment, coloured by place. ◇ An event from the calendar feed the Radar reads (sample data).
+        ● The peak of a moment, coloured by place. A letter is a creator's post: posted, scripted (on its post-by day) or
+        an idea they said yes to (two days before the peak, the best time to post). ◇ An event from the calendar feed the Radar reads (sample data).
         “Running” counts the moments whose window covers that day. Places come from each moment: the seed, the scout who
         raised it, or the calendar event the Radar found it in.
       </p>
@@ -193,7 +291,7 @@ function Head() {
       <div>
         <div className="eyebrow">Discover</div>
         <h1>Calendar</h1>
-        <p className="sub">Every moment VidCi follows, on the days it runs and in the place it happens. Pick a place to see only its moments.</p>
+        <p className="sub">Every moment of the season on one calendar, with the best days to post and what each creator has planned. Pick a place or a creator to narrow it; pick a day to see what it holds.</p>
       </div>
     </header>
   );

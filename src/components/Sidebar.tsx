@@ -2,12 +2,13 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { ThemeToggle } from "./theme";
 
 type Item = { href: string; label: string; badge?: number; soon?: string };
 
 const SECTIONS: Array<[string, Item[]]> = [
   ["Discover", [
-    { href: "/", label: "Today" },
+    { href: "/today", label: "Today" },
     { href: "/radar", label: "Radar" },
     { href: "/moments", label: "Moments" },
     { href: "/calendar", label: "Calendar" },
@@ -26,11 +27,12 @@ const SECTIONS: Array<[string, Item[]]> = [
     { href: "/reputation", label: "Reputation" },
   ]],
   ["Evidence", [{ href: "/runs", label: "Dry runs" }]],
+  ["Audience", [{ href: "/watch", label: "Viewer app" }]],
 ];
 
 export function Sidebar({ live, model, pendingMoments, scoutInbox, radarInbox = 0 }: { live: boolean; model: string; pendingMoments: number; scoutInbox: number; radarInbox?: number }) {
   const path = usePathname();
-  const active = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
+  const active = (href: string) => path === href || path.startsWith(`${href}/`);
   return (
     <aside className="side">
       <div className="brand">VidCi</div>
@@ -62,6 +64,10 @@ export function Sidebar({ live, model, pendingMoments, scoutInbox, radarInbox = 
           </div>
         ))}
       </nav>
+      <div className="side-foot">
+        <ThemeToggle />
+        <Link href="/" className="nv">About VidCi</Link>
+      </div>
       <div className="mode">
         {live ? (
           <span className="pill ok" style={{ alignSelf: "flex-start" }}>Live · {model}</span>

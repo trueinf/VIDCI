@@ -246,7 +246,7 @@ const TOPIC_WORDS: Array<[string, RegExp]> = [
 /** Note kinds that can start a moment of their own when no moment matches. */
 const NEW_MOMENT_TYPES = ["New moment", "Field note"];
 
-export type NoteInput = { scoutId: string; type: string; text: string; claim: string; place: string };
+export type NoteInput = { scoutId: string; type: string; text: string; claim: string; place: string; voice?: string; linked?: boolean };
 
 type Tagging = { topic: string; momentId: string; claim: string; tags: string[]; via: string };
 
@@ -327,8 +327,9 @@ export async function submitNote(input: NoteInput): Promise<Result> {
   const when = new Date().toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
   const note: ScoutNote = {
     id, scoutId: scout.id, who: `${scout.name} · ${clean.place || scout.area}`, when, type: clean.type, status: "pending",
-    voice: "Typed note", note: text, claim: tagging.claim, topic: tagging.topic,
-    tags: [...tagging.tags, `Tagged by ${tagging.via}`], corrob: [], facts: [], merged: [],
+    voice: clean.voice || "Typed note", declaredLink: !!clean.linked, note: text, claim: tagging.claim, topic: tagging.topic,
+    tags: [...tagging.tags, `Tagged by ${tagging.via}`, ...(clean.linked ? ["Declared link to the venue or event: check it is not promotion"] : [])],
+    corrob: [], facts: [], merged: [],
     proposal: tagging.momentId
       ? `Add this claim to ${tagging.momentId}'s briefs as a ground fact once it is at least likely.`
       : created

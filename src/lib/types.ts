@@ -44,6 +44,7 @@ export type Need = {
   asked: number; // 1-5
   answered: number; // 1-5, how well it is answered today
   owner: string; // creator id
+  addedAt?: string; // when a viewer's question added it; ideas written before then don't answer it
 };
 
 /** Where a moment happens: a city or town (or a whole state), its state and country, and optionally a neighbourhood. */
@@ -111,6 +112,7 @@ export type ScoutNote = {
   type: string; // New moment | Overused angle | New rule | Moment change | Evidence | Field note
   status: NoteStatus;
   voice?: string;
+  declaredLink?: boolean; // the scout said they are linked to the venue or event
   note: string;
   claim?: string;
   topic: string; // the trust topic this note is judged on

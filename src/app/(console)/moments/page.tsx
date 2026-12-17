@@ -16,8 +16,9 @@ export default function Moments() {
         <div>
           <div className="eyebrow">Discover</div>
           <h1>Moments</h1>
-          <p className="sub">A moment reaches the engine only after a person approves it. Need gap = asked × (6 − answered well).</p>
+          <p className="sub">What is happening, when, and what to avoid. A moment reaches the engine only after a person approves it. Need gap = asked × (6 − answered well).</p>
         </div>
+        <Link className="btn ghost" href="/calendar">Open the calendar</Link>
       </header>
       {moments.map((m) => (
         <article key={m.id} id={m.id} className="card" style={m.status !== "approved" ? { borderColor: "var(--gold)", borderStyle: "dashed" } : undefined}>

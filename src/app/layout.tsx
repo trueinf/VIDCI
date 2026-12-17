@@ -7,12 +7,18 @@ const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variabl
 
 export const metadata: Metadata = {
   title: "VidCi",
-  description: "A creator idea engine that gives every creator ideas nobody else got.",
+  description: "VidCi gives every creator ideas that fit them and nobody else, timed to what is about to happen in their city.",
 };
+
+const THEME_SCRIPT = `try{var t=localStorage.getItem("vidci-theme");if(t==="night")document.documentElement.dataset.theme="night"}catch(e){}`;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${serif.variable} ${inter.variable}`}>
+    <html lang="en" className={`${serif.variable} ${inter.variable}`} suppressHydrationWarning>
+      <head>
+        {/* Apply the saved theme before the first paint, so night mode never flashes white. */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
       <body>{children}</body>
     </html>
   );
