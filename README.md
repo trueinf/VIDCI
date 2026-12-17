@@ -84,6 +84,24 @@ are signed off by hand. The script is "ready to shoot" only when every check pas
   adds a need the creator owns, so the next run gives them the need bonus. Praise and friction can be added to the
   creator's brief. Vikram's comments and November posts are seeded from the MVP as sample data.
 
+## Creator view (private links)
+
+Each creator gets a phone-friendly page of their own at `/c/<token>`, without the console. Copy their link from the
+Creators page (**Copy link**) and send it to them. It has four tabs:
+
+- **Ideas:** their kept ideas from the latest run of every approved moment, moments still ahead first. The gut check
+  ("I would film this" / "Not me") is the same one the console shows; "Not me" teaches their fingerprint. After a yes
+  they can ask VidCi to write the script.
+- **Scripts:** the latest version of each script. They sign off ("I'd film this script") or ask for a change (needs an
+  AI key). Checks only the team can sign show as waiting. Once every check is done they describe their cut for review.
+- **Review:** the review of each cut. They tick the fixes they made, send the next cut, and mark it posted (blocked
+  while a rights fix is open).
+- **Results:** their posts and how each did against their usual. The team still records the views.
+
+Links are signed with `VIDCI_LINK_SECRET`, or with a secret made on first start and kept in the database. Changing it
+retires every link. Each action checks that the idea, script or cut belongs to the link's creator. A link is the only
+protection, as with the console, which still has no login.
+
 ## Radar: detecting new moments (Radar page)
 
 Radar reads three feeds and proposes moments before they peak. A person decides every candidate.
@@ -133,11 +151,12 @@ Search data says what everyone is already asking; a scout says what is about to 
 - `data/feeds-seed.json`: sample search, calendar and social feeds for Radar (not real data).
 - `src/lib/radar/`: `detect.ts` (spikes, surges, events, grouping, matching, drafting), `importers.ts` (Trends CSV,
   `.ics`, social CSV), `actions.ts` (create, merge, dismiss), `store.ts` (feeds and candidates).
+- `src/lib/creator.ts`: creator links and what a creator can see and do; the pages are `src/app/c/[token]/` and `src/components/creator.tsx`.
 - `src/lib/scout.ts`: the ladder, approval, note effects, outcomes and trust, and tagging of new notes.
 - `src/lib/engine/script.ts` and `compare.ts`: script writing and checks; setup comparisons.
 - `src/lib/ship/`: `review.ts` (cuts, fixes, posting), `performance.ts` (results and what they teach), `reputation.ts` (comments, asks, brief notes).
 - `data/funnel-seed.json`: the funnel report's 500 Dry Run 1 ideas with their concept tags.
-- `src/app/`: pages (Today, Radar, Moments, Scout, Signals, Creators, Moment run, Ideas, Scripts, Review, Performance, Reputation, Dry runs) and API routes.
+- `src/app/(console)/`: the operator console's pages (Today, Radar, Moments, Scout, Signals, Creators, Moment run, Ideas, Scripts, Review, Performance, Reputation, Dry runs) and API routes.
 
 ## Not built yet
 

@@ -268,3 +268,14 @@ export function RunPanel({ momentId, steps, initialRun, canRun, blockedReason, c
     </div>
   );
 }
+
+/** Copies a creator's private link (with this site's address) so the team can send it to them. */
+export function CopyLink({ path }: { path: string }) {
+  const [done, setDone] = useState(false);
+  return (
+    <button className="vb" onClick={async () => {
+      try { await navigator.clipboard.writeText(`${window.location.origin}${path}`); setDone(true); setTimeout(() => setDone(false), 2000); }
+      catch { window.prompt("Copy this link:", `${window.location.origin}${path}`); }
+    }}>{done ? "Copied" : "Copy link"}</button>
+  );
+}

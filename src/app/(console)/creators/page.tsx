@@ -1,4 +1,6 @@
-import { BoundaryForm, ExampleForm } from "@/components/client";
+import Link from "next/link";
+import { BoundaryForm, CopyLink, ExampleForm } from "@/components/client";
+import { linkFor } from "@/lib/creator";
 import { getCreators } from "@/lib/db";
 
 export default function Creators() {
@@ -9,7 +11,7 @@ export default function Creators() {
         <div>
           <div className="eyebrow">Make</div>
           <h1>Creators</h1>
-          <p className="sub">The fingerprint does most of the separating work: in Dry Run 1 it cut shared concepts from 88% to 19%.</p>
+          <p className="sub">The fingerprint does most of the separating work: in Dry Run 1 it cut shared concepts from 88% to 19%. Send each creator their private link to their own view.</p>
         </div>
       </header>
       {creators.map((c) => (
@@ -25,6 +27,11 @@ export default function Creators() {
               <span className="pill">{c.insider}</span>
               <span className="pill">Goal: {c.goal}</span>
             </div>
+          </div>
+          <div className="row">
+            <Link className="vb" style={{ display: "inline-flex", alignItems: "center", textDecoration: "none" }} href={linkFor(c.id)} target="_blank">Open creator view</Link>
+            <CopyLink path={linkFor(c.id)} />
+            <span className="foot">A private link: {c.name.split(" ")[0]} sees their own ideas, scripts, review notes and results, and nothing else.</span>
           </div>
           <div className="g3">
             <div><div className="ct">Core traits</div><ul>{c.core.map((t) => <li key={t}>{t}</li>)}</ul></div>
